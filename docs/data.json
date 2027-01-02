@@ -388274,18 +388274,2200 @@
           "is_tw_holding": false
         }
       }
+    },
+    {
+      "date": "2027-01-02",
+      "timestamp": "2027-01-02T02:23:16.732361+00:00",
+      "market": {
+        "fgi": 40.7,
+        "fgi_rating": "fear",
+        "fgi_history": [
+          {
+            "date": "2027-01-01",
+            "score": 40.7
+          },
+          {
+            "date": "2026-12-31",
+            "score": 40.7
+          },
+          {
+            "date": "2026-12-30",
+            "score": 47.2
+          },
+          {
+            "date": "2026-12-29",
+            "score": 51.3
+          },
+          {
+            "date": "2026-12-28",
+            "score": 50.7
+          },
+          {
+            "date": "2026-12-24",
+            "score": 52.4
+          },
+          {
+            "date": "2026-12-23",
+            "score": 51.7
+          },
+          {
+            "date": "2026-12-22",
+            "score": 48.9
+          },
+          {
+            "date": "2026-12-21",
+            "score": 43.3
+          },
+          {
+            "date": "2026-12-18",
+            "score": 44.5
+          },
+          {
+            "date": "2026-12-17",
+            "score": 37.4
+          },
+          {
+            "date": "2026-12-16",
+            "score": 28.2
+          },
+          {
+            "date": "2026-12-15",
+            "score": 24.0
+          },
+          {
+            "date": "2026-12-14",
+            "score": 25.8
+          },
+          {
+            "date": "2026-12-11",
+            "score": 27.8
+          },
+          {
+            "date": "2026-12-10",
+            "score": 24.5
+          },
+          {
+            "date": "2026-12-09",
+            "score": 27.9
+          },
+          {
+            "date": "2026-12-08",
+            "score": 29.3
+          },
+          {
+            "date": "2026-12-07",
+            "score": 31.3
+          },
+          {
+            "date": "2026-12-04",
+            "score": 33.7
+          }
+        ],
+        "vix": 17.69,
+        "vix_change": 5.17,
+        "vix_history": [
+          28.44,
+          35.89,
+          26.62,
+          26.36,
+          28.29,
+          26.8,
+          23.81,
+          21.96,
+          19.26,
+          18.38,
+          18.46,
+          21.67,
+          23.26,
+          21.83,
+          20.73,
+          26.23,
+          23.25,
+          24.61,
+          25.4,
+          23.77,
+          20.38,
+          17.39,
+          17.0,
+          17.35,
+          15.68,
+          14.82,
+          15.43,
+          15.55,
+          16.82,
+          17.69
+        ],
+        "tnx": 5.2,
+        "tnx_change": 2.85,
+        "credit_spread": null,
+        "cs_history": [],
+        "sox": 9339.92,
+        "sox_change": -1.6,
+        "sox_history": [
+          9652.8,
+          9419.72,
+          8408.59,
+          9588.05,
+          8832.5,
+          8774.86,
+          9186.71,
+          9438.71,
+          9883.19,
+          9626.8,
+          10002.29,
+          9362.48,
+          8991.85,
+          8933.82,
+          9228.14,
+          8794.95,
+          9167.84,
+          8886.08,
+          8840.19,
+          9369.93,
+          10180.03,
+          10194.41,
+          10125.62,
+          9662.64,
+          9831.27,
+          9743.25,
+          9825.07,
+          9634.8,
+          9491.35,
+          9339.92
+        ],
+        "usd_twd": 33.067,
+        "usd_twd_change": 0.184,
+        "usd_twd_history": [
+          32.93,
+          33.026,
+          32.955,
+          32.848,
+          32.921,
+          33.189,
+          32.918,
+          32.987,
+          32.873,
+          32.901,
+          32.963,
+          32.918,
+          33.04,
+          32.965,
+          32.961,
+          32.999,
+          33.037,
+          33.044,
+          33.055,
+          33.104,
+          33.067,
+          33.099,
+          33.104,
+          33.016,
+          33.078,
+          33.054,
+          32.985,
+          33.061,
+          33.006,
+          33.067
+        ],
+        "environment": {
+          "label": "Neutral",
+          "color": "yellow",
+          "emoji": "🟡"
+        }
+      },
+      "position_risk": {
+        "tech_concentration": {
+          "tech_pct": 0.8289,
+          "tech_pct_display": "82.9%",
+          "is_warning": true,
+          "breakdown": {
+            "QQQ": {
+              "cost_twd": 31.3,
+              "pct": 49.4
+            },
+            "SMH": {
+              "cost_twd": 20.4,
+              "pct": 32.1
+            },
+            "NVDA": {
+              "cost_twd": 0.8,
+              "pct": 1.3
+            }
+          },
+          "portfolio": {
+            "total_usd": 20115.36,
+            "total_twd": 633634.0,
+            "breakdown": {
+              "QQQ": {
+                "shares": 15,
+                "price": 662.52,
+                "value_usd": 9937.8,
+                "value_twd": 313041.0,
+                "pct": 49.4
+              },
+              "SMH": {
+                "shares": 15,
+                "price": 431.04,
+                "value_usd": 6465.6,
+                "value_twd": 203666.0,
+                "pct": 32.1
+              },
+              "NVDA": {
+                "shares": 2,
+                "price": 134.85,
+                "value_usd": 269.7,
+                "value_twd": 8496.0,
+                "pct": 1.3
+              },
+              "MSFT": {
+                "shares": 4,
+                "price": 457.31,
+                "value_usd": 1829.24,
+                "value_twd": 57621.0,
+                "pct": 9.1
+              },
+              "TSLA": {
+                "shares": 2,
+                "price": 389.99,
+                "value_usd": 779.98,
+                "value_twd": 24569.0,
+                "pct": 3.9
+              },
+              "GOOG": {
+                "shares": 3,
+                "price": 277.68,
+                "value_usd": 833.04,
+                "value_twd": 26241.0,
+                "pct": 4.1
+              }
+            }
+          }
+        },
+        "drawdown_20pct": {
+          "loss_twd": 12.7,
+          "loss_pct": 16.9,
+          "invested_pct": 84.5,
+          "invested_twd": 63.4
+        },
+        "bullets": {
+          "per_trade_twd": 3.8,
+          "pyramid_bullets": [
+            {
+              "label": "第一階 -10%",
+              "drop_pct": -10.0,
+              "amount_twd": 1.1
+            },
+            {
+              "label": "第二階 -20%",
+              "drop_pct": -20.0,
+              "amount_twd": 1.1
+            },
+            {
+              "label": "第三階 -30%",
+              "drop_pct": -30.0,
+              "amount_twd": 1.5
+            }
+          ]
+        },
+        "fomc": {
+          "date": "N/A",
+          "days": null
+        },
+        "next_earnings": {
+          "symbol": "TSM",
+          "date": "2027-01-14",
+          "days": 12
+        },
+        "pyramid_status": {
+          "QQQ": {
+            "triggered": false,
+            "base_price": 487.92,
+            "base_label": "成本價",
+            "drop_pct": 35.8,
+            "levels": []
+          },
+          "SMH": {
+            "triggered": false,
+            "base_price": 185.37,
+            "base_label": "成本價",
+            "drop_pct": 132.5,
+            "levels": []
+          },
+          "NVDA": {
+            "triggered": true,
+            "base_price": 174.18,
+            "base_label": "成本價",
+            "drop_pct": -22.6,
+            "levels": [
+              {
+                "label": "第一階 -10%",
+                "threshold": -10.0,
+                "current": -22.6,
+                "bullets_pct": 30.0
+              },
+              {
+                "label": "第二階 -20%",
+                "threshold": -20.0,
+                "current": -22.6,
+                "bullets_pct": 30.0
+              }
+            ]
+          },
+          "MSFT": {
+            "triggered": false,
+            "base_price": 409.0,
+            "base_label": "成本價",
+            "drop_pct": 11.8,
+            "levels": []
+          },
+          "TSLA": {
+            "triggered": false,
+            "base_price": 370.3,
+            "base_label": "成本價",
+            "drop_pct": 5.3,
+            "levels": []
+          },
+          "GOOG": {
+            "triggered": true,
+            "base_price": 309.1,
+            "base_label": "成本價",
+            "drop_pct": -10.2,
+            "levels": [
+              {
+                "label": "第一階 -10%",
+                "threshold": -10.0,
+                "current": -10.2,
+                "bullets_pct": 30.0
+              }
+            ]
+          }
+        },
+        "total_capital_twd": 750000
+      },
+      "sector_etfs": {
+        "QQQ": {
+          "price": 662.52,
+          "change_1d": -1.06,
+          "change_5d": -2.69
+        },
+        "SMH": {
+          "price": 431.04,
+          "change_1d": -1.4,
+          "change_5d": -3.89
+        },
+        "XLF": {
+          "price": 54.9,
+          "change_1d": -0.96,
+          "change_5d": -2.14
+        },
+        "XLE": {
+          "price": 62.74,
+          "change_1d": 0.11,
+          "change_5d": 1.06
+        },
+        "GLD": {
+          "price": 326.88,
+          "change_1d": 1.44,
+          "change_5d": -1.67
+        }
+      },
+      "stocks": {
+        "QQQ": {
+          "symbol": "QQQ",
+          "is_etf": true,
+          "price": 662.52,
+          "week52_high": 762.86,
+          "week52_low": 555.6,
+          "pct_from_52w_high": -13.15,
+          "pct_from_52w_low": 19.24,
+          "market_cap": 462439645184.0,
+          "pe_trailing": null,
+          "pe_forward": null,
+          "gross_margin": null,
+          "roe": null,
+          "debt_to_equity": null,
+          "fcf": null,
+          "fcf_yield": null,
+          "analyst_target": null,
+          "analyst_count": null,
+          "upside_pct": null,
+          "rsi14": 63.69,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 688.14458984375,
+          "pct_from_ma200": -3.72,
+          "vol_5d": 27221480.0,
+          "vol_60d": 48071151.666666664,
+          "vol_ratio": 0.57,
+          "change_pct": -1.06,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": null,
+          "news": [
+            {
+              "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+              "url": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/"
+            },
+            {
+              "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+              "url": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/"
+            },
+            {
+              "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html"
+            }
+          ],
+          "rsi_label": "偏高",
+          "vol_label": "縮量",
+          "ma200_label": "均線附近",
+          "pct_from_cost": 35.78,
+          "pe_mean_10y": null,
+          "pe_25pct": null,
+          "pe_75pct": null,
+          "pe_source": "etf"
+        },
+        "SMH": {
+          "symbol": "SMH",
+          "is_etf": true,
+          "price": 431.04,
+          "week52_high": 671.83,
+          "week52_low": 359.86,
+          "pct_from_52w_high": -35.84,
+          "pct_from_52w_low": 19.78,
+          "market_cap": 60126281728.0,
+          "pe_trailing": null,
+          "pe_forward": null,
+          "gross_margin": null,
+          "roe": null,
+          "debt_to_equity": null,
+          "fcf": null,
+          "fcf_yield": null,
+          "analyst_target": null,
+          "analyst_count": null,
+          "upside_pct": null,
+          "rsi14": 56.18,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 528.7642185974121,
+          "pct_from_ma200": -18.48,
+          "vol_5d": 5759240.0,
+          "vol_60d": 10670683.333333334,
+          "vol_ratio": 0.54,
+          "change_pct": -1.4,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": null,
+          "news": [
+            {
+              "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+              "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/"
+            },
+            {
+              "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
+              "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/"
+            },
+            {
+              "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
+              "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/"
+            }
+          ],
+          "rsi_label": "中性",
+          "vol_label": "縮量",
+          "ma200_label": "偏低",
+          "pct_from_cost": 132.53,
+          "pe_mean_10y": null,
+          "pe_25pct": null,
+          "pe_75pct": null,
+          "pe_source": "etf"
+        },
+        "NVDA": {
+          "symbol": "NVDA",
+          "is_etf": false,
+          "price": 134.85,
+          "week52_high": 243.37,
+          "week52_low": 118.25,
+          "pct_from_52w_high": -44.59,
+          "pct_from_52w_low": 14.04,
+          "market_cap": 3236400201728.0,
+          "pe_trailing": 14.484426,
+          "pe_forward": 8.10366,
+          "gross_margin": 0.74921,
+          "roe": 1.17364,
+          "debt_to_equity": 14.517,
+          "fcf": 77337624576.0,
+          "fcf_yield": 2.39,
+          "analyst_target": 231.90237,
+          "analyst_count": 59,
+          "upside_pct": 71.97,
+          "rsi14": 58.77,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 196.69972980499267,
+          "pct_from_ma200": -31.44,
+          "vol_5d": 138705700.0,
+          "vol_60d": 240117233.33333334,
+          "vol_ratio": 0.58,
+          "change_pct": -1.33,
+          "gross_margin_trend": [
+            71.07,
+            74.99,
+            72.72,
+            56.93
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-02-24",
+          "news": [
+            {
+              "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+              "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
+            },
+            {
+              "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+              "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
+            },
+            {
+              "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+              "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/"
+            }
+          ],
+          "rsi_label": "中性",
+          "vol_label": "縮量",
+          "ma200_label": "嚴重偏低",
+          "pct_from_cost": -22.58,
+          "pe_mean_10y": 43.5,
+          "pe_25pct": 39.8,
+          "pe_75pct": 52.6,
+          "pe_source": "alpha_vantage"
+        },
+        "MSFT": {
+          "symbol": "MSFT",
+          "is_etf": false,
+          "price": 457.31,
+          "week52_high": 559.15,
+          "week52_low": 349.2,
+          "pct_from_52w_high": -18.21,
+          "pct_from_52w_low": 30.96,
+          "market_cap": 3396072898560.0,
+          "pe_trailing": 23.867954,
+          "pe_forward": 18.875416,
+          "gross_margin": 0.67657,
+          "roe": 0.34221,
+          "debt_to_equity": 28.465,
+          "fcf": 2994125056.0,
+          "fcf_yield": 0.09,
+          "analyst_target": 635.32465,
+          "analyst_count": 54,
+          "upside_pct": 38.93,
+          "rsi14": 60.67,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 450.3647496032715,
+          "pct_from_ma200": 1.54,
+          "vol_5d": 11971680.0,
+          "vol_60d": 25425060.0,
+          "vol_ratio": 0.47,
+          "change_pct": -1.05,
+          "gross_margin_trend": [
+            67.94,
+            68.82,
+            69.76,
+            68.92
+          ],
+          "gross_margin_improving": false,
+          "earnings_date": "2027-01-27",
+          "news": [
+            {
+              "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+              "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
+            },
+            {
+              "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+              "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+            },
+            {
+              "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+              "url": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/"
+            }
+          ],
+          "rsi_label": "偏高",
+          "vol_label": "縮量",
+          "ma200_label": "均線附近",
+          "pct_from_cost": 11.81,
+          "pe_mean_10y": 34.7,
+          "pe_25pct": 23.4,
+          "pe_75pct": 36.0,
+          "pe_source": "alpha_vantage"
+        },
+        "TSLA": {
+          "symbol": "TSLA",
+          "is_etf": false,
+          "price": 389.99,
+          "week52_high": 458.34,
+          "week52_low": 297.38,
+          "pct_from_52w_high": -14.91,
+          "pct_from_52w_low": 31.14,
+          "market_cap": 1541536088064.0,
+          "pe_trailing": 428.56042,
+          "pe_forward": 180.52501,
+          "gross_margin": 0.19285999,
+          "roe": 0.03844,
+          "debt_to_equity": 18.295,
+          "fcf": 5210999808.0,
+          "fcf_yield": 0.34,
+          "analyst_target": 407.37326,
+          "analyst_count": 43,
+          "upside_pct": 4.46,
+          "rsi14": 79.87,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 378.75044891357425,
+          "pct_from_ma200": 2.97,
+          "vol_5d": 19068100.0,
+          "vol_60d": 34332160.0,
+          "vol_ratio": 0.56,
+          "change_pct": 0.63,
+          "gross_margin_trend": [
+            18.03,
+            17.86,
+            18.25,
+            25.6
+          ],
+          "gross_margin_improving": false,
+          "earnings_date": "2027-01-27",
+          "news": [
+            {
+              "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+              "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
+            },
+            {
+              "title": "8 bold AI predictions for 2027",
+              "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
+            },
+            {
+              "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+              "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
+            }
+          ],
+          "rsi_label": "超買",
+          "vol_label": "縮量",
+          "ma200_label": "均線附近",
+          "pct_from_cost": 5.32,
+          "pe_mean_10y": 190.7,
+          "pe_25pct": 79.4,
+          "pe_75pct": 313.6,
+          "pe_source": "alpha_vantage"
+        },
+        "GOOG": {
+          "symbol": "GOOG",
+          "is_etf": false,
+          "price": 277.68,
+          "week52_high": 404.47,
+          "week52_low": 255.825,
+          "pct_from_52w_high": -31.35,
+          "pct_from_52w_low": 8.54,
+          "market_cap": 3413797765120.0,
+          "pe_trailing": 14.500261,
+          "pe_forward": 17.95377,
+          "gross_margin": 0.60857,
+          "roe": 0.44286,
+          "debt_to_equity": 22.187,
+          "fcf": -1162499968.0,
+          "fcf_yield": -0.03,
+          "analyst_target": 389.86667,
+          "analyst_count": 15,
+          "upside_pct": 40.4,
+          "rsi14": 58.94,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 330.4274726867676,
+          "pct_from_ma200": -15.96,
+          "vol_5d": 12835400.0,
+          "vol_60d": 22922310.0,
+          "vol_ratio": 0.56,
+          "change_pct": -0.26,
+          "gross_margin_trend": [
+            59.65,
+            58.2,
+            56.63,
+            55.38
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-02-03",
+          "news": [
+            {
+              "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+              "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+            },
+            {
+              "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+              "url": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/"
+            },
+            {
+              "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+              "url": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/"
+            }
+          ],
+          "rsi_label": "中性",
+          "vol_label": "縮量",
+          "ma200_label": "偏低",
+          "pct_from_cost": -10.16,
+          "pe_mean_10y": 25.1,
+          "pe_25pct": 23.5,
+          "pe_75pct": 28.9,
+          "pe_source": "alpha_vantage"
+        },
+        "BRK-B": {
+          "symbol": "BRK-B",
+          "is_etf": false,
+          "price": 587.01,
+          "week52_high": 596.92,
+          "week52_low": 464.01,
+          "pct_from_52w_high": -1.66,
+          "pct_from_52w_low": 26.51,
+          "market_cap": 1247114035200.0,
+          "pe_trailing": 16.429052,
+          "pe_forward": 25.727299,
+          "gross_margin": 0.26602,
+          "roe": 0.10574,
+          "debt_to_equity": 17.127,
+          "fcf": 52474249216.0,
+          "fcf_yield": 4.21,
+          "analyst_target": 564.6667,
+          "analyst_count": 3,
+          "upside_pct": -3.81,
+          "rsi14": 72.52,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 513.3569993591309,
+          "pct_from_ma200": 14.35,
+          "vol_5d": 2674720.0,
+          "vol_60d": 4916020.0,
+          "vol_ratio": 0.54,
+          "change_pct": -0.74,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": "2027-03-01",
+          "news": [
+            {
+              "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+              "url": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/"
+            },
+            {
+              "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+              "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/"
+            },
+            {
+              "title": "Pay Cash For A $50,000 Car, Or Borrow?",
+              "url": "https://www.trefis.com/stock/spy/articles/638821/pay-cash-for-a-50-000-car-or-borrow/2027-01-01"
+            }
+          ],
+          "rsi_label": "超買",
+          "vol_label": "縮量",
+          "ma200_label": "偏高",
+          "pct_from_cost": null,
+          "pe_mean_10y": 24.1,
+          "pe_25pct": 20.7,
+          "pe_75pct": 25.4,
+          "pe_source": "alpha_vantage"
+        },
+        "V": {
+          "symbol": "V",
+          "is_etf": false,
+          "price": 434.24,
+          "week52_high": 448.63,
+          "week52_low": 293.89,
+          "pct_from_52w_high": -3.21,
+          "pct_from_52w_low": 47.76,
+          "market_cap": 809553231872.0,
+          "pe_trailing": 34.878716,
+          "pe_forward": 25.319157,
+          "gross_margin": 0.97678,
+          "roe": 0.63507,
+          "debt_to_equity": 63.568,
+          "fcf": 20983375872.0,
+          "fcf_yield": 2.59,
+          "analyst_target": 462.65683,
+          "analyst_count": 38,
+          "upside_pct": 6.54,
+          "rsi14": 53.27,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 363.60051666259767,
+          "pct_from_ma200": 19.43,
+          "vol_5d": 3973620.0,
+          "vol_60d": 6557316.666666667,
+          "vol_ratio": 0.61,
+          "change_pct": -2.0,
+          "gross_margin_trend": [
+            80.39,
+            80.36,
+            80.4,
+            79.89
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-01-26",
+          "news": [
+            {
+              "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
+              "url": "https://www.fool.com/investing/2027/01/01/visa-stock-has-soared-27-this-year-is-there-more-room-to-run-in-2027/"
+            },
+            {
+              "title": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html"
+            },
+            {
+              "title": "Visa (V) Declines More Than Market: Some Information for Investors",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-declines-more-market-214505101.html"
+            }
+          ],
+          "rsi_label": "中性",
+          "vol_label": "縮量",
+          "ma200_label": "偏高",
+          "pct_from_cost": null,
+          "pe_mean_10y": 29.5,
+          "pe_25pct": 26.9,
+          "pe_75pct": 30.8,
+          "pe_source": "alpha_vantage"
+        },
+        "META": {
+          "symbol": "META",
+          "is_etf": false,
+          "price": 703.13,
+          "week52_high": 779.82,
+          "week52_low": 520.26,
+          "pct_from_52w_high": -9.83,
+          "pct_from_52w_low": 35.15,
+          "market_cap": 1797369888768.0,
+          "pe_trailing": 23.989424,
+          "pe_forward": 19.774527,
+          "gross_margin": 0.81034,
+          "roe": 0.32264,
+          "debt_to_equity": 42.161,
+          "fcf": 16848499712.0,
+          "fcf_yield": 0.94,
+          "analyst_target": 840.88336,
+          "analyst_count": 59,
+          "upside_pct": 19.59,
+          "rsi14": 64.78,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 630.5268252563477,
+          "pct_from_ma200": 11.51,
+          "vol_5d": 9498400.0,
+          "vol_60d": 17806833.333333332,
+          "vol_ratio": 0.53,
+          "change_pct": -0.29,
+          "gross_margin_trend": [
+            82.0,
+            81.67,
+            80.76,
+            78.35
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-01-27",
+          "news": [
+            {
+              "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+              "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
+            },
+            {
+              "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html"
+            },
+            {
+              "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+              "url": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp"
+            }
+          ],
+          "rsi_label": "偏高",
+          "vol_label": "縮量",
+          "ma200_label": "偏高",
+          "pct_from_cost": null,
+          "pe_mean_10y": 24.0,
+          "pe_25pct": 22.2,
+          "pe_75pct": 27.0,
+          "pe_source": "alpha_vantage"
+        },
+        "ASML": {
+          "symbol": "ASML",
+          "is_etf": false,
+          "price": 1354.29,
+          "week52_high": 1999.96,
+          "week52_low": 1133.48,
+          "pct_from_52w_high": -32.28,
+          "pct_from_52w_low": 19.48,
+          "market_cap": 521967403008.0,
+          "pe_trailing": 33.324066,
+          "pe_forward": 21.139301,
+          "gross_margin": 0.54337,
+          "roe": 0.65636003,
+          "debt_to_equity": 8.897,
+          "fcf": 10374124544.0,
+          "fcf_yield": 1.99,
+          "analyst_target": 1937.9025,
+          "analyst_count": 17,
+          "upside_pct": 43.09,
+          "rsi14": 60.82,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 1588.6058026123046,
+          "pct_from_ma200": -14.75,
+          "vol_5d": 883560.0,
+          "vol_60d": 1667953.3333333333,
+          "vol_ratio": 0.53,
+          "change_pct": -0.98,
+          "gross_margin_trend": [
+            52.83,
+            51.28,
+            51.29,
+            50.54
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-01-27",
+          "news": [
+            {
+              "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html"
+            },
+            {
+              "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+              "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/"
+            },
+            {
+              "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+              "url": "https://247wallst.com/investing/2027/01/01/intels-ceo-admitted-cutting-edge-chips-are-increasingly-expensive-which-is-why-i-cant-stop-buying-asml/"
+            }
+          ],
+          "rsi_label": "偏高",
+          "vol_label": "縮量",
+          "ma200_label": "偏低",
+          "pct_from_cost": null,
+          "pe_mean_10y": 40.8,
+          "pe_25pct": 35.5,
+          "pe_75pct": 45.3,
+          "pe_source": "alpha_vantage"
+        },
+        "TSM": {
+          "symbol": "TSM",
+          "is_etf": false,
+          "price": 339.09,
+          "week52_high": 487.47,
+          "week52_low": 311.7,
+          "pct_from_52w_high": -30.44,
+          "pct_from_52w_low": 8.79,
+          "market_cap": 1758681104384.0,
+          "pe_trailing": 21.97602,
+          "pe_forward": 14.49315,
+          "gross_margin": 0.65846,
+          "roe": 0.4186,
+          "debt_to_equity": 15.188,
+          "fcf": 1042594725888.0,
+          "fcf_yield": 59.28,
+          "analyst_target": 596.93994,
+          "analyst_count": 19,
+          "upside_pct": 76.04,
+          "rsi14": 58.3,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 399.8630160522461,
+          "pct_from_ma200": -15.2,
+          "vol_5d": 7006260.0,
+          "vol_60d": 14376395.0,
+          "vol_ratio": 0.49,
+          "change_pct": -0.67,
+          "gross_margin_trend": [
+            59.89,
+            56.12,
+            54.36,
+            59.56
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-01-14",
+          "news": [
+            {
+              "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+              "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq"
+            },
+            {
+              "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+              "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/"
+            },
+            {
+              "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+              "url": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/"
+            }
+          ],
+          "rsi_label": "中性",
+          "vol_label": "縮量",
+          "ma200_label": "偏低",
+          "pct_from_cost": null,
+          "pe_mean_10y": 22.2,
+          "pe_25pct": 14.8,
+          "pe_75pct": 27.4,
+          "pe_source": "alpha_vantage"
+        },
+        "PLTR": {
+          "symbol": "PLTR",
+          "is_etf": false,
+          "price": 210.54,
+          "week52_high": 216.19,
+          "week52_low": 106.37,
+          "pct_from_52w_high": -2.61,
+          "pct_from_52w_low": 97.93,
+          "market_cap": 507295596544.0,
+          "pe_trailing": 145.2,
+          "pe_forward": 82.00514,
+          "gross_margin": 0.84744,
+          "roe": 0.40907001,
+          "debt_to_equity": 1.986,
+          "fcf": 2652487680.0,
+          "fcf_yield": 0.52,
+          "analyst_target": 224.84454,
+          "analyst_count": 33,
+          "upside_pct": 6.79,
+          "rsi14": 79.88,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 160.05117443084717,
+          "pct_from_ma200": 31.55,
+          "vol_5d": 13769920.0,
+          "vol_60d": 22299598.333333332,
+          "vol_ratio": 0.62,
+          "change_pct": -1.12,
+          "gross_margin_trend": [
+            82.37,
+            80.25,
+            80.62,
+            78.56
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-02-01",
+          "news": [
+            {
+              "title": "Axon Made About $1 Billion Before Stock Pay in 2024-2025 and “Pretty Much Nothing” After. Holders Pay in Dilution",
+              "url": "https://www.tikr.com/blog/axon-made-about-1-billion-before-stock-pay-in-2024-2025-and-pretty-much-nothing-after-holders-pay-in-dilution?ref=yahoofinance&tlnk=yf-270101-v7ccp7fq"
+            },
+            {
+              "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+              "url": "https://247wallst.com/investing/2027/01/01/the-nasdaq-100-just-dumped-coreweave-and-smart-money-quietly-rotated-into-profitable-ai-software-instead/"
+            },
+            {
+              "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+              "url": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31"
+            }
+          ],
+          "rsi_label": "超買",
+          "vol_label": "縮量",
+          "ma200_label": "嚴重偏高",
+          "pct_from_cost": null,
+          "pe_mean_10y": 155.3,
+          "pe_25pct": 107.0,
+          "pe_75pct": 184.5,
+          "pe_source": "alpha_vantage"
+        },
+        "GLD": {
+          "symbol": "GLD",
+          "is_etf": true,
+          "price": 326.88,
+          "week52_high": 509.7,
+          "week52_low": 313.96,
+          "pct_from_52w_high": -35.87,
+          "pct_from_52w_low": 4.12,
+          "market_cap": 121222176768.0,
+          "pe_trailing": null,
+          "pe_forward": null,
+          "gross_margin": null,
+          "roe": null,
+          "debt_to_equity": null,
+          "fcf": null,
+          "fcf_yield": null,
+          "analyst_target": null,
+          "analyst_count": null,
+          "upside_pct": null,
+          "rsi14": 38.05,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 387.85559982299804,
+          "pct_from_ma200": -15.72,
+          "vol_5d": 5773380.0,
+          "vol_60d": 9142586.666666666,
+          "vol_ratio": 0.63,
+          "change_pct": 1.44,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": null,
+          "news": [
+            {
+              "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+              "url": "https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/"
+            },
+            {
+              "title": "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800",
+              "url": "https://247wallst.com/personal-finance/2026/12/31/his-grandmother-bought-28-gold-coins-for-about-8100-two-days-before-the-year-2000-and-hid-them-in-a-flour-tin-her-44-year-old-grandson-found-them-worth-about-101800/"
+            },
+            {
+              "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
+              "url": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/"
+            }
+          ],
+          "rsi_label": "偏低",
+          "vol_label": "縮量",
+          "ma200_label": "偏低",
+          "pct_from_cost": null,
+          "pe_mean_10y": null,
+          "pe_25pct": null,
+          "pe_75pct": null,
+          "pe_source": null
+        }
+      },
+      "dip_radar": {
+        "triggers": {
+          "conditions": [
+            {
+              "id": "fgi",
+              "label": "恐慌指數 FGI",
+              "description": "CNN Fear & Greed < 25（極度恐慌）",
+              "threshold": 25,
+              "value": 40.7,
+              "triggered": false,
+              "gap": 15.7,
+              "tip": "目前 40.7，距觸發 +15.7"
+            },
+            {
+              "id": "vix",
+              "label": "波動率 VIX",
+              "description": "VIX > 30（市場恐慌）",
+              "threshold": 30,
+              "value": 17.69,
+              "triggered": false,
+              "gap": -12.3,
+              "tip": "目前 17.69，距觸發 -12.3"
+            },
+            {
+              "id": "credit_spread",
+              "label": "信用利差 HY OAS",
+              "description": "垃圾債利差 > 500bps（市場真正恐慌）",
+              "threshold": 500,
+              "value": null,
+              "triggered": false,
+              "gap": null,
+              "tip": "需設定 FRED_API_KEY"
+            }
+          ],
+          "triggered_count": 0,
+          "radar_active": false,
+          "summary": "🔵 等待訊號 — 0/3 條件成立（需 2 個）"
+        },
+        "dip_targets": [
+          {
+            "symbol": "BRK-B",
+            "price": 587.01,
+            "rsi14": 72.52,
+            "vol_ratio": 0.54,
+            "change_pct": -0.74,
+            "pyramid": {
+              "triggered": false,
+              "levels": [],
+              "drop_pct": null,
+              "base_price": null,
+              "base_label": ""
+            },
+            "action": "等待市場觸發"
+          },
+          {
+            "symbol": "V",
+            "price": 434.24,
+            "rsi14": 53.27,
+            "vol_ratio": 0.61,
+            "change_pct": -2.0,
+            "pyramid": {
+              "triggered": false,
+              "levels": [],
+              "drop_pct": null,
+              "base_price": null,
+              "base_label": ""
+            },
+            "action": "等待市場觸發"
+          },
+          {
+            "symbol": "META",
+            "price": 703.13,
+            "rsi14": 64.78,
+            "vol_ratio": 0.53,
+            "change_pct": -0.29,
+            "pyramid": {
+              "triggered": false,
+              "levels": [],
+              "drop_pct": null,
+              "base_price": null,
+              "base_label": ""
+            },
+            "action": "等待市場觸發"
+          },
+          {
+            "symbol": "ASML",
+            "price": 1354.29,
+            "rsi14": 60.82,
+            "vol_ratio": 0.53,
+            "change_pct": -0.98,
+            "pyramid": {
+              "triggered": false,
+              "levels": [],
+              "drop_pct": null,
+              "base_price": null,
+              "base_label": ""
+            },
+            "action": "等待市場觸發"
+          },
+          {
+            "symbol": "GOOG",
+            "price": 277.68,
+            "rsi14": 58.94,
+            "vol_ratio": 0.56,
+            "change_pct": -0.26,
+            "pyramid": {
+              "triggered": true,
+              "base_price": 309.1,
+              "base_label": "成本價",
+              "drop_pct": -10.2,
+              "levels": [
+                {
+                  "label": "第一階 -10%",
+                  "threshold": -10.0,
+                  "current": -10.2,
+                  "bullets_pct": 30.0
+                }
+              ]
+            },
+            "action": "等待市場觸發"
+          }
+        ]
+      },
+      "swing": {
+        "swing_results": [
+          {
+            "symbol": "ASML",
+            "price": 1354.29,
+            "change_pct": -0.98,
+            "buffett": {
+              "status": "green",
+              "label": "🟢 護城河穩固",
+              "reason": "FCF正 + 毛利率穩健 + ROE>66%",
+              "score": 3,
+              "fcf_positive": true,
+              "margin_ok": true,
+              "roe_ok": true
+            },
+            "marks": {
+              "status": "green",
+              "label": "🟢 歷史低估值區",
+              "reason": "PE 33.324066 vs 10年均值 40.8（折扣 18%）",
+              "pe_now": 33.324066,
+              "pe_mean": 40.8,
+              "discount_pct": 18.3,
+              "undervalued": true
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=60.82，成交量=0.53x",
+              "rsi": 60.82,
+              "vol_ratio": 0.53,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 2,
+            "all_green": false,
+            "signal": ""
+          },
+          {
+            "symbol": "V",
+            "price": 434.24,
+            "change_pct": -2.0,
+            "buffett": {
+              "status": "green",
+              "label": "🟢 護城河穩固",
+              "reason": "FCF正 + 毛利率穩健 + ROE>64%",
+              "score": 3,
+              "fcf_positive": true,
+              "margin_ok": true,
+              "roe_ok": true
+            },
+            "marks": {
+              "status": "red",
+              "label": "🔴 估值偏高",
+              "reason": "PE 34.878716 vs 10年均值 29.5（折扣 -18%）",
+              "pe_now": 34.878716,
+              "pe_mean": 29.5,
+              "discount_pct": -18.2,
+              "undervalued": false
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=53.27，成交量=0.61x",
+              "rsi": 53.27,
+              "vol_ratio": 0.61,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 1,
+            "all_green": false,
+            "signal": ""
+          },
+          {
+            "symbol": "META",
+            "price": 703.13,
+            "change_pct": -0.29,
+            "buffett": {
+              "status": "green",
+              "label": "🟢 護城河穩固",
+              "reason": "FCF正 + 毛利率穩健 + ROE>32%",
+              "score": 3,
+              "fcf_positive": true,
+              "margin_ok": true,
+              "roe_ok": true
+            },
+            "marks": {
+              "status": "yellow",
+              "label": "🟡 估值中性",
+              "reason": "PE 23.989424 vs 10年均值 24.0（折扣 0%）（需更大安全邊際）",
+              "pe_now": 23.989424,
+              "pe_mean": 24.0,
+              "discount_pct": 0.0,
+              "undervalued": false
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=64.78，成交量=0.53x",
+              "rsi": 64.78,
+              "vol_ratio": 0.53,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 1,
+            "all_green": false,
+            "signal": ""
+          },
+          {
+            "symbol": "GOOG",
+            "price": 277.68,
+            "change_pct": -0.26,
+            "buffett": {
+              "status": "yellow",
+              "label": "🟡 部分條件成立",
+              "reason": "FCF負 / 毛利率OK / ROE=44%",
+              "score": 2,
+              "fcf_positive": false,
+              "margin_ok": true,
+              "roe_ok": true
+            },
+            "marks": {
+              "status": "green",
+              "label": "🟢 歷史低估值區",
+              "reason": "PE 14.500261 vs 10年均值 25.1（折扣 42%）",
+              "pe_now": 14.500261,
+              "pe_mean": 25.1,
+              "discount_pct": 42.2,
+              "undervalued": true
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=58.94，成交量=0.56x",
+              "rsi": 58.94,
+              "vol_ratio": 0.56,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 1,
+            "all_green": false,
+            "signal": ""
+          },
+          {
+            "symbol": "TSM",
+            "price": 339.09,
+            "change_pct": -0.67,
+            "buffett": {
+              "status": "green",
+              "label": "🟢 護城河穩固",
+              "reason": "FCF正 + 毛利率穩健 + ROE>42%",
+              "score": 3,
+              "fcf_positive": true,
+              "margin_ok": true,
+              "roe_ok": true
+            },
+            "marks": {
+              "status": "yellow",
+              "label": "🟡 估值中性",
+              "reason": "PE 21.97602 vs 10年均值 22.2（折扣 1%）（需更大安全邊際）",
+              "pe_now": 21.97602,
+              "pe_mean": 22.2,
+              "discount_pct": 1.0,
+              "undervalued": false
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=58.3，成交量=0.49x",
+              "rsi": 58.3,
+              "vol_ratio": 0.49,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 1,
+            "all_green": false,
+            "signal": ""
+          },
+          {
+            "symbol": "PLTR",
+            "price": 210.54,
+            "change_pct": -1.12,
+            "buffett": {
+              "status": "green",
+              "label": "🟢 護城河穩固",
+              "reason": "FCF正 + 毛利率穩健 + ROE>41%",
+              "score": 3,
+              "fcf_positive": true,
+              "margin_ok": true,
+              "roe_ok": true
+            },
+            "marks": {
+              "status": "yellow",
+              "label": "🟡 估值中性",
+              "reason": "PE 145.2 vs 10年均值 155.3（折扣 7%）（需更大安全邊際）",
+              "pe_now": 145.2,
+              "pe_mean": 155.3,
+              "discount_pct": 6.5,
+              "undervalued": false
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=79.88，成交量=0.62x",
+              "rsi": 79.88,
+              "vol_ratio": 0.62,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 1,
+            "all_green": false,
+            "signal": ""
+          },
+          {
+            "symbol": "BRK-B",
+            "price": 587.01,
+            "change_pct": -0.74,
+            "buffett": {
+              "status": "red",
+              "label": "🔴 基本面偏弱",
+              "reason": "FCF=正 / 毛利率=惡化 / ROE=偏低",
+              "score": 1,
+              "fcf_positive": true,
+              "margin_ok": false,
+              "roe_ok": false
+            },
+            "marks": {
+              "status": "yellow",
+              "label": "🟡 估值中性",
+              "reason": "PE 16.429052 vs 10年均值 24.1（折扣 32%）（需更大安全邊際）",
+              "pe_now": 16.429052,
+              "pe_mean": 24.1,
+              "discount_pct": 31.8,
+              "undervalued": true
+            },
+            "tech": {
+              "status": "red",
+              "label": "🔴 尚未出現反轉訊號",
+              "reason": "RSI=72.52，成交量=0.54x",
+              "rsi": 72.52,
+              "vol_ratio": 0.54,
+              "rsi_ok": false,
+              "vol_ok": false
+            },
+            "green_count": 0,
+            "all_green": false,
+            "signal": ""
+          }
+        ],
+        "nvda_special": {
+          "holding": {
+            "cost": 174.18,
+            "price": 134.85,
+            "pct_from_cost": -22.58,
+            "label": "距成本 -22.6%"
+          },
+          "buffett": {
+            "status": "green",
+            "label": "🟢 護城河穩固",
+            "reason": "FCF正 + 毛利率穩健 + ROE>117%",
+            "score": 3,
+            "fcf_positive": true,
+            "margin_ok": true,
+            "roe_ok": true
+          },
+          "marks": {
+            "status": "green",
+            "label": "🟢 歷史低估值區",
+            "reason": "PE 14.484426 vs 10年均值 43.5（折扣 67%）",
+            "pe_now": 14.484426,
+            "pe_mean": 43.5,
+            "discount_pct": 66.7,
+            "undervalued": true
+          },
+          "tech": {
+            "status": "red",
+            "label": "🔴 尚未出現反轉訊號",
+            "reason": "RSI=58.77，成交量=0.58x",
+            "rsi": 58.77,
+            "vol_ratio": 0.58,
+            "rsi_ok": false,
+            "vol_ok": false
+          },
+          "green_count": 2,
+          "all_green": false
+        },
+        "all_green_list": []
+      },
+      "dynamic": {
+        "results": [],
+        "summary": "動態掃描已跳過（測試模式）",
+        "scanned": 0,
+        "hits": 0
+      },
+      "agents": {
+        "analyst": {
+          "per_stock": {
+            "QQQ": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=63.69，量能0.57x，暫無反轉訊號",
+              "rsi": 63.69,
+              "vol": 0.57
+            },
+            "SMH": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=56.18，量能0.54x，暫無反轉訊號",
+              "rsi": 56.18,
+              "vol": 0.54
+            },
+            "NVDA": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=58.77，量能0.58x，暫無反轉訊號",
+              "rsi": 58.77,
+              "vol": 0.58
+            },
+            "MSFT": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=60.67，量能0.47x，暫無反轉訊號",
+              "rsi": 60.67,
+              "vol": 0.47
+            },
+            "TSLA": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=79.87，量能0.56x，暫無反轉訊號",
+              "rsi": 79.87,
+              "vol": 0.56
+            },
+            "GOOG": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=58.94，量能0.56x，暫無反轉訊號",
+              "rsi": 58.94,
+              "vol": 0.56
+            },
+            "BRK-B": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=72.52，量能0.54x，暫無反轉訊號",
+              "rsi": 72.52,
+              "vol": 0.54
+            },
+            "V": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=53.27，量能0.61x，暫無反轉訊號",
+              "rsi": 53.27,
+              "vol": 0.61
+            },
+            "META": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=64.78，量能0.53x，暫無反轉訊號",
+              "rsi": 64.78,
+              "vol": 0.53
+            },
+            "ASML": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=60.82，量能0.53x，暫無反轉訊號",
+              "rsi": 60.82,
+              "vol": 0.53
+            },
+            "TSM": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=58.3，量能0.49x，暫無反轉訊號",
+              "rsi": 58.3,
+              "vol": 0.49
+            },
+            "PLTR": {
+              "status": "🔴",
+              "label": "尚未到位",
+              "reason": "RSI=79.88，量能0.62x，暫無反轉訊號",
+              "rsi": 79.88,
+              "vol": 0.62
+            }
+          },
+          "source": "rule_engine"
+        },
+        "buffett": {
+          "per_stock": {
+            "QQQ": {
+              "status": "❌",
+              "label": "基本面偏弱，暫不考慮",
+              "reason": "FCF需關注",
+              "score": 0
+            },
+            "SMH": {
+              "status": "❌",
+              "label": "基本面偏弱，暫不考慮",
+              "reason": "FCF需關注",
+              "score": 0
+            },
+            "NVDA": {
+              "status": "✅",
+              "label": "護城河穩固，值得長期持有",
+              "reason": "FCF正、ROE 117%、毛利率75%、毛利率改善中",
+              "score": 4
+            },
+            "MSFT": {
+              "status": "⚠️",
+              "label": "基本面尚可，持續觀察",
+              "reason": "FCF正、ROE 34%、毛利率68%",
+              "score": 3
+            },
+            "TSLA": {
+              "status": "❌",
+              "label": "基本面偏弱，暫不考慮",
+              "reason": "FCF正、ROE 4%偏低",
+              "score": 1
+            },
+            "GOOG": {
+              "status": "⚠️",
+              "label": "基本面尚可，持續觀察",
+              "reason": "FCF需關注、ROE 44%、毛利率61%、毛利率改善中",
+              "score": 3
+            },
+            "BRK-B": {
+              "status": "❌",
+              "label": "基本面偏弱，暫不考慮",
+              "reason": "FCF正、ROE 11%偏低",
+              "score": 1
+            },
+            "V": {
+              "status": "✅",
+              "label": "護城河穩固，值得長期持有",
+              "reason": "FCF正、ROE 64%、毛利率98%、毛利率改善中",
+              "score": 4
+            },
+            "META": {
+              "status": "✅",
+              "label": "護城河穩固，值得長期持有",
+              "reason": "FCF正、ROE 32%、毛利率81%、毛利率改善中",
+              "score": 4
+            },
+            "ASML": {
+              "status": "✅",
+              "label": "護城河穩固，值得長期持有",
+              "reason": "FCF正、ROE 66%、毛利率54%、毛利率改善中",
+              "score": 4
+            },
+            "TSM": {
+              "status": "✅",
+              "label": "護城河穩固，值得長期持有",
+              "reason": "FCF正、ROE 42%、毛利率66%、毛利率改善中",
+              "score": 4
+            },
+            "PLTR": {
+              "status": "✅",
+              "label": "護城河穩固，值得長期持有",
+              "reason": "FCF正、ROE 41%、毛利率85%、毛利率改善中",
+              "score": 4
+            }
+          },
+          "source": "rule_engine"
+        },
+        "marks": {
+          "pendulum": {
+            "label": "中性",
+            "emoji": "🟡",
+            "detail": "市場情緒中性，風險報酬均衡"
+          },
+          "per_stock": {
+            "QQQ": {
+              "status": "🟡",
+              "label": "數據不足",
+              "reason": "PE數據不可用，無法評估",
+              "pe_now": null,
+              "pe_mean": null
+            },
+            "SMH": {
+              "status": "🟡",
+              "label": "數據不足",
+              "reason": "PE數據不可用，無法評估",
+              "pe_now": null,
+              "pe_mean": null
+            },
+            "NVDA": {
+              "status": "🟢",
+              "label": "歷史低估值區，風險報酬合理",
+              "reason": "PE=14.484426 vs 10年均值43.5（低估67%）",
+              "pe_now": 14.484426,
+              "pe_mean": 43.5
+            },
+            "MSFT": {
+              "status": "🟢",
+              "label": "歷史低估值區，風險報酬合理",
+              "reason": "PE=23.867954 vs 10年均值34.7（低估31%）",
+              "pe_now": 23.867954,
+              "pe_mean": 34.7
+            },
+            "TSLA": {
+              "status": "🔴",
+              "label": "仍在歷史高估值區，風險偏高",
+              "reason": "PE=428.56042 vs 10年均值190.7（溢價125%）",
+              "pe_now": 428.56042,
+              "pe_mean": 190.7
+            },
+            "GOOG": {
+              "status": "🟢",
+              "label": "歷史低估值區，風險報酬合理",
+              "reason": "PE=14.500261 vs 10年均值25.1（低估42%）",
+              "pe_now": 14.500261,
+              "pe_mean": 25.1
+            },
+            "BRK-B": {
+              "status": "🟢",
+              "label": "歷史低估值區，風險報酬合理",
+              "reason": "PE=16.429052 vs 10年均值24.1（低估32%）",
+              "pe_now": 16.429052,
+              "pe_mean": 24.1
+            },
+            "V": {
+              "status": "🔴",
+              "label": "仍在歷史高估值區，風險偏高",
+              "reason": "PE=34.878716 vs 10年均值29.5（溢價18%）",
+              "pe_now": 34.878716,
+              "pe_mean": 29.5
+            },
+            "META": {
+              "status": "🟡",
+              "label": "估值中性，需更大安全邊際",
+              "reason": "PE=23.989424 vs 10年均值24.0（折扣0%，不夠大）",
+              "pe_now": 23.989424,
+              "pe_mean": 24.0
+            },
+            "ASML": {
+              "status": "🟢",
+              "label": "歷史低估值區，風險報酬合理",
+              "reason": "PE=33.324066 vs 10年均值40.8（低估18%）",
+              "pe_now": 33.324066,
+              "pe_mean": 40.8
+            },
+            "TSM": {
+              "status": "🟡",
+              "label": "估值中性，需更大安全邊際",
+              "reason": "PE=21.97602 vs 10年均值22.2（折扣1%，不夠大）",
+              "pe_now": 21.97602,
+              "pe_mean": 22.2
+            },
+            "PLTR": {
+              "status": "🟡",
+              "label": "估值中性，需更大安全邊際",
+              "reason": "PE=145.2 vs 10年均值155.3（折扣7%，不夠大）",
+              "pe_now": 145.2,
+              "pe_mean": 155.3
+            }
+          },
+          "source": "rule_engine"
+        },
+        "divergence": {
+          "consensus_pct": 25,
+          "has_divergence": true,
+          "label": "⚡ 三腦出現分歧，請自行判斷"
+        }
+      },
+      "summary": "市場環境：🟡Neutral。 逢低加碼雷達待機（0/3條件）。 目前無波段三燈全綠標的。 市場鐘擺：中性。 ⚡ 三腦出現分歧，請自行判斷",
+      "tw_stocks": {
+        "0050.TW": {
+          "symbol": "0050.TW",
+          "error": null,
+          "is_etf": true,
+          "price": 90.9,
+          "week52_high": 116.6,
+          "week52_low": 65.8,
+          "pct_from_52w_high": -22.04,
+          "pct_from_52w_low": 38.15,
+          "market_cap": 2583054516224.0,
+          "pe_trailing": null,
+          "pe_forward": null,
+          "gross_margin": null,
+          "roe": null,
+          "debt_to_equity": null,
+          "fcf": null,
+          "fcf_yield": null,
+          "analyst_target": null,
+          "analyst_count": null,
+          "upside_pct": null,
+          "rsi14": 49.64,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 98.23858081817627,
+          "pct_from_ma200": -7.47,
+          "vol_5d": 72506295.0,
+          "vol_60d": 191807962.98333332,
+          "vol_ratio": 0.38,
+          "change_pct": -0.66,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": null,
+          "news": [],
+          "tw_name": "元大台灣50",
+          "cost": 49.77,
+          "shares": 7000,
+          "is_tw_holding": true,
+          "pct_from_cost": 82.64,
+          "unrealized_pnl_twd": 287910.0
+        },
+        "00981A.TW": {
+          "symbol": "00981A.TW",
+          "error": null,
+          "is_etf": true,
+          "price": 20.25,
+          "week52_high": 32.88,
+          "week52_low": 16.52,
+          "pct_from_52w_high": -38.41,
+          "pct_from_52w_low": 22.58,
+          "market_cap": 291676422144.0,
+          "pe_trailing": null,
+          "pe_forward": null,
+          "gross_margin": null,
+          "roe": null,
+          "debt_to_equity": null,
+          "fcf": null,
+          "fcf_yield": null,
+          "analyst_target": null,
+          "analyst_count": null,
+          "upside_pct": null,
+          "rsi14": 44.65,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 26.083820123672485,
+          "pct_from_ma200": -22.37,
+          "vol_5d": 132541198.0,
+          "vol_60d": 326040330.8,
+          "vol_ratio": 0.41,
+          "change_pct": -0.39,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": null,
+          "news": [],
+          "tw_name": "主動統一台股增長",
+          "cost": 17.81,
+          "shares": 3000,
+          "is_tw_holding": true,
+          "pct_from_cost": 13.7,
+          "unrealized_pnl_twd": 7320.0
+        },
+        "00988A.TW": {
+          "symbol": "00988A.TW",
+          "error": null,
+          "is_etf": true,
+          "price": 13.89,
+          "week52_high": 23.86,
+          "week52_low": 10.04,
+          "pct_from_52w_high": -41.79,
+          "pct_from_52w_low": 38.35,
+          "market_cap": 36731990016.0,
+          "pe_trailing": null,
+          "pe_forward": null,
+          "gross_margin": null,
+          "roe": null,
+          "debt_to_equity": null,
+          "fcf": null,
+          "fcf_yield": null,
+          "analyst_target": null,
+          "analyst_count": null,
+          "upside_pct": null,
+          "rsi14": 64.61,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 16.378350024223327,
+          "pct_from_ma200": -15.19,
+          "vol_5d": 9732979.6,
+          "vol_60d": 21113878.816666666,
+          "vol_ratio": 0.46,
+          "change_pct": 1.76,
+          "gross_margin_trend": null,
+          "gross_margin_improving": null,
+          "earnings_date": null,
+          "news": [],
+          "tw_name": "主動統一全球創新",
+          "cost": 10.89,
+          "shares": 2000,
+          "is_tw_holding": true,
+          "pct_from_cost": 27.55,
+          "unrealized_pnl_twd": 6000.0
+        },
+        "2308.TW": {
+          "symbol": "2308.TW",
+          "error": null,
+          "is_etf": false,
+          "price": 1115.0,
+          "week52_high": 2585.0,
+          "week52_low": 864.0,
+          "pct_from_52w_high": -56.87,
+          "pct_from_52w_low": 29.05,
+          "market_cap": 2896261021696.0,
+          "pe_trailing": 33.543922,
+          "pe_forward": 18.58015,
+          "gross_margin": 0.35268003,
+          "roe": 0.28527,
+          "debt_to_equity": 29.935,
+          "fcf": 44518887424.0,
+          "fcf_yield": 1.54,
+          "analyst_target": 2141.8572,
+          "analyst_count": 21,
+          "upside_pct": 92.09,
+          "rsi14": 56.01,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 1695.6152117919921,
+          "pct_from_ma200": -34.24,
+          "vol_5d": 8095768.0,
+          "vol_60d": 14913729.583333334,
+          "vol_ratio": 0.54,
+          "change_pct": 2.29,
+          "gross_margin_trend": [
+            34.27,
+            32.43,
+            29.21,
+            28.81
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-02-24",
+          "news": [
+            {
+              "title": "Delta Electronics plans around $400m Thai manufacturing expansion",
+              "url": "https://www.investmentmonitor.ai/news/delta-electronics-plans-around-400m-thai-manufacturing-expansion/"
+            },
+            {
+              "title": "Should Liquid Cooling Partnership Require Action From Schneider Electric (ENXTPA:SU) Investors?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/liquid-cooling-partnership-require-action-002008486.html"
+            },
+            {
+              "title": "Is Schneider Electric (ENXTPA:SU) Undervalued On Its New Motion Hardware Partnership?",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/schneider-electric-enxtpa-su-undervalued-111151209.html"
+            }
+          ],
+          "tw_name": "台達電",
+          "cost": 1056.85,
+          "shares": 13,
+          "is_tw_holding": true,
+          "pct_from_cost": 5.5,
+          "unrealized_pnl_twd": 756.0
+        },
+        "2330.TW": {
+          "symbol": "2330.TW",
+          "error": null,
+          "is_etf": false,
+          "price": 2150.0,
+          "week52_high": 2590.0,
+          "week52_low": 1545.0,
+          "pct_from_52w_high": -16.99,
+          "pct_from_52w_low": 39.16,
+          "market_cap": 55754585276416.0,
+          "pe_trailing": 22.05807,
+          "pe_forward": 14.337245,
+          "gross_margin": 0.65846,
+          "roe": 0.4186,
+          "debt_to_equity": 15.188,
+          "fcf": 1042594725888.0,
+          "fcf_yield": 1.87,
+          "analyst_target": 3422.7144,
+          "analyst_count": 35,
+          "upside_pct": 59.2,
+          "rsi14": 53.08,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 2258.2545184326173,
+          "pct_from_ma200": -4.79,
+          "vol_5d": 15876575.2,
+          "vol_60d": 32763109.7,
+          "vol_ratio": 0.48,
+          "change_pct": -1.15,
+          "gross_margin_trend": [
+            59.89,
+            56.12,
+            54.36,
+            59.56
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-01-14",
+          "news": [
+            {
+              "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+              "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq"
+            },
+            {
+              "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+              "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/"
+            },
+            {
+              "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+              "url": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/"
+            }
+          ],
+          "tw_name": "2330.TW",
+          "cost": null,
+          "shares": null,
+          "is_tw_holding": false
+        },
+        "2454.TW": {
+          "symbol": "2454.TW",
+          "error": null,
+          "is_etf": false,
+          "price": 3740.0,
+          "week52_high": 5480.0,
+          "week52_low": 1415.0,
+          "pct_from_52w_high": -31.75,
+          "pct_from_52w_low": 164.31,
+          "market_cap": 5973265612800.0,
+          "pe_trailing": 60.128616,
+          "pe_forward": 24.181282,
+          "gross_margin": 0.46240002,
+          "roe": 0.22211,
+          "debt_to_equity": 34.319,
+          "fcf": 10728997888.0,
+          "fcf_yield": 0.18,
+          "analyst_target": 6054.778,
+          "analyst_count": 27,
+          "upside_pct": 61.89,
+          "rsi14": 48.22,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 3654.2722094726564,
+          "pct_from_ma200": 2.35,
+          "vol_5d": 4390243.8,
+          "vol_60d": 9727234.65,
+          "vol_ratio": 0.45,
+          "change_pct": 0.54,
+          "gross_margin_trend": [
+            47.5,
+            49.64,
+            47.84,
+            49.36
+          ],
+          "gross_margin_improving": false,
+          "earnings_date": "2027-02-11",
+          "news": [
+            {
+              "title": "Wedbush Has a bullish Message For TSMC Stock Investors",
+              "url": "https://finance.yahoo.com/markets/stocks/articles/wedbush-bullish-message-tsmc-stock-152355570.html"
+            },
+            {
+              "title": "The AI Boom Has an Unexpected Casualty: Affordable Smartphones",
+              "url": "https://finance.yahoo.com/technology/articles/ai-boom-unexpected-casualty-affordable-013004652.html"
+            },
+            {
+              "title": "Broadcom Is “Taking Some Incremental Share” at Amazon and Google, per an Analyst. Amazon’s Nvidia Order Says Otherwise",
+              "url": "https://www.tikr.com/blog/broadcom-is-taking-some-incremental-share-at-amazon-and-google-per-an-analyst-amazons-nvidia-order-says-otherwise?ref=yahoofinance&tlnk=yf-261215-5652m8vm"
+            }
+          ],
+          "tw_name": "2454.TW",
+          "cost": null,
+          "shares": null,
+          "is_tw_holding": false
+        },
+        "2317.TW": {
+          "symbol": "2317.TW",
+          "error": null,
+          "is_etf": false,
+          "price": 224.5,
+          "week52_high": 314.0,
+          "week52_low": 187.5,
+          "pct_from_52w_high": -28.5,
+          "pct_from_52w_low": 19.73,
+          "market_cap": 3159672225792.0,
+          "pe_trailing": 13.672351,
+          "pe_forward": 9.028178,
+          "gross_margin": 0.06042,
+          "roe": 0.13494,
+          "debt_to_equity": 69.019,
+          "fcf": -203723784192.0,
+          "fcf_yield": -6.45,
+          "analyst_target": 337.4,
+          "analyst_count": 20,
+          "upside_pct": 50.29,
+          "rsi14": 59.35,
+          "kd_k": null,
+          "kd_d": null,
+          "ma200": 236.3329879760742,
+          "pct_from_ma200": -5.01,
+          "vol_5d": 19328775.4,
+          "vol_60d": 39703571.4,
+          "vol_ratio": 0.49,
+          "change_pct": -0.44,
+          "gross_margin_trend": [
+            6.15,
+            6.25,
+            6.3,
+            6.04
+          ],
+          "gross_margin_improving": true,
+          "earnings_date": "2027-03-16",
+          "news": [
+            {
+              "title": "Taiwan Warns Trump That America's AI Ambitions Need Its Chips",
+              "url": "https://finance.yahoo.com/technology/ai/articles/taiwan-warns-trump-americas-ai-122854612.html"
+            },
+            {
+              "title": "Foxconn, Rakuten Medical to develop AI cancer planning tool",
+              "url": "https://www.hospitalmanagement.net/news/foxconn-rakuten-medical-ai-cancer-tool/"
+            },
+            {
+              "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
+              "url": "https://finance.yahoo.com/technology/ai/articles/foxconn-cooperating-probe-report-nvidia-040237510.html"
+            }
+          ],
+          "tw_name": "2317.TW",
+          "cost": null,
+          "shares": null,
+          "is_tw_holding": false
+        }
+      }
     }
   ],
   "latest": {
-    "date": "2027-01-01",
-    "timestamp": "2027-01-01T02:22:14.432283+00:00",
+    "date": "2027-01-02",
+    "timestamp": "2027-01-02T02:23:16.732361+00:00",
     "market": {
-      "fgi": 40.8,
+      "fgi": 40.7,
       "fgi_rating": "fear",
       "fgi_history": [
         {
+          "date": "2027-01-01",
+          "score": 40.7
+        },
+        {
           "date": "2026-12-31",
-          "score": 40.8
+          "score": 40.7
         },
         {
           "date": "2026-12-30",
@@ -388358,10 +390540,6 @@
         {
           "date": "2026-12-04",
           "score": 33.7
-        },
-        {
-          "date": "2026-12-03",
-          "score": 41.9
         }
       ],
       "vix": 17.69,
@@ -388577,7 +390755,7 @@
       "next_earnings": {
         "symbol": "TSM",
         "date": "2027-01-14",
-        "days": 13
+        "days": 12
       },
       "pyramid_status": {
         "QQQ": {
@@ -388647,29 +390825,29 @@
     },
     "sector_etfs": {
       "QQQ": {
-        "price": 669.63,
-        "change_1d": -0.75,
-        "change_5d": -1.65
+        "price": 662.52,
+        "change_1d": -1.06,
+        "change_5d": -2.69
       },
       "SMH": {
-        "price": 437.14,
-        "change_1d": -1.55,
-        "change_5d": -2.53
+        "price": 431.04,
+        "change_1d": -1.4,
+        "change_5d": -3.89
       },
       "XLF": {
-        "price": 55.43,
+        "price": 54.9,
         "change_1d": -0.96,
-        "change_5d": -1.19
+        "change_5d": -2.14
       },
       "XLE": {
-        "price": 62.67,
-        "change_1d": -0.7,
-        "change_5d": 0.95
+        "price": 62.74,
+        "change_1d": 0.11,
+        "change_5d": 1.06
       },
       "GLD": {
-        "price": 322.23,
-        "change_1d": -0.62,
-        "change_5d": -3.07
+        "price": 326.88,
+        "change_1d": 1.44,
+        "change_5d": -1.67
       }
     },
     "stocks": {
@@ -388692,33 +390870,33 @@
         "analyst_target": null,
         "analyst_count": null,
         "upside_pct": null,
-        "rsi14": 56.71,
+        "rsi14": 63.69,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 687.8330639648437,
-        "pct_from_ma200": -3.68,
-        "vol_5d": 27148539.2,
-        "vol_60d": 48065073.266666666,
-        "vol_ratio": 0.56,
-        "change_pct": -0.75,
+        "ma200": 688.14458984375,
+        "pct_from_ma200": -3.72,
+        "vol_5d": 27221480.0,
+        "vol_60d": 48071151.666666664,
+        "vol_ratio": 0.57,
+        "change_pct": -1.06,
         "gross_margin_trend": null,
         "gross_margin_improving": null,
         "earnings_date": null,
         "news": [
           {
+            "title": "Invesco QQQ's Unluckiest Buyers Waited Almost 15 Years to Break Even. Here's What $100 a Month Starting the Same Day Is Worth Now.",
+            "url": "https://www.fool.com/investing/2027/01/01/invesco-qqq-s-unluckiest-buyers-waited-almost-15-years-to-break-even-here-s-what-usd100-a-month-starting-the-same-day-is-worth-now/"
+          },
+          {
+            "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+            "url": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/"
+          },
+          {
             "title": "Trump Signs 15-Year U.S. Ban on Chinese Cars, yet BYD and NIO Stocks Show Little Stress",
             "url": "https://finance.yahoo.com/markets/stocks/articles/trump-signs-15-u-ban-190649589.html"
-          },
-          {
-            "title": "Exchange-Traded Funds Drop as US Equities Fall After Midday",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-drop-us-170159430.html"
-          },
-          {
-            "title": "Can the S&P 500 (SPX) Hit 8,800 in 2027? Here’s Why Evercore Sees Growth Stocks and NVDA Leading",
-            "url": "https://finance.yahoo.com/news/p-500-spx-hit-8-163742007.html"
           }
         ],
-        "rsi_label": "中性",
+        "rsi_label": "偏高",
         "vol_label": "縮量",
         "ma200_label": "均線附近",
         "pct_from_cost": 35.78,
@@ -388746,19 +390924,23 @@
         "analyst_target": null,
         "analyst_count": null,
         "upside_pct": null,
-        "rsi14": 50.8,
+        "rsi14": 56.18,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 528.587434387207,
-        "pct_from_ma200": -18.45,
-        "vol_5d": 5693353.6,
-        "vol_60d": 10665192.8,
-        "vol_ratio": 0.53,
-        "change_pct": -1.55,
+        "ma200": 528.7642185974121,
+        "pct_from_ma200": -18.48,
+        "vol_5d": 5759240.0,
+        "vol_60d": 10670683.333333334,
+        "vol_ratio": 0.54,
+        "change_pct": -1.4,
         "gross_margin_trend": null,
         "gross_margin_improving": null,
         "earnings_date": null,
         "news": [
+          {
+            "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+            "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/"
+          },
           {
             "title": "Should You Sell the Semiconductor ETF After One of Its Worst Quarters Ever?",
             "url": "https://www.fool.com/investing/2026/12/31/should-you-sell-the-semiconductor-etf-after-one-of-its-worst-quarters-ever/"
@@ -388766,10 +390948,6 @@
           {
             "title": "The Fed Now Lists an AI Spending Pullback as a Risk to the Economy, and Nvidia Stock Is Down 27%",
             "url": "https://247wallst.com/investing/2026/12/31/the-fed-now-lists-an-ai-spending-pullback-as-a-risk-to-the-economy-and-nvidia-stock-is-down-27/"
-          },
-          {
-            "title": "Oil Prices, Treasury Yields Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
-            "url": "https://finance.yahoo.com/markets/commodities/articles/oil-prices-treasury-yields-pressure-111524330.html"
           }
         ],
         "rsi_label": "中性",
@@ -388800,15 +390978,15 @@
         "analyst_target": 231.90237,
         "analyst_count": 59,
         "upside_pct": 71.97,
-        "rsi14": 53.3,
+        "rsi14": 58.77,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 196.93160655975342,
-        "pct_from_ma200": -31.52,
-        "vol_5d": 138505225.6,
-        "vol_60d": 240100527.13333333,
+        "ma200": 196.69972980499267,
+        "pct_from_ma200": -31.44,
+        "vol_5d": 138705700.0,
+        "vol_60d": 240117233.33333334,
         "vol_ratio": 0.58,
-        "change_pct": -2.46,
+        "change_pct": -1.33,
         "gross_margin_trend": [
           71.07,
           74.99,
@@ -388819,16 +390997,16 @@
         "earnings_date": "2027-02-24",
         "news": [
           {
-            "title": "Growth stocks got punched in the mouth in 2026. Don't count them out.",
-            "url": "https://finance.yahoo.com/markets/article/growth-stocks-got-punched-in-the-mouth-in-2026-dont-count-them-out-131902149.html"
+            "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+            "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
           },
           {
-            "title": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day",
-            "url": "https://finance.yahoo.com/markets/article/nvidia-lost-the-stock-market-crown-history-says-that-usually-ends-in-a-rebound-chart-of-the-day-110000278.html"
+            "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+            "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
           },
           {
-            "title": "Quanta Services' $63.7 Billion Backlog, Explained",
-            "url": "https://www.fool.com/investing/2026/12/31/quanta-services-637-billion-backlog-explained/"
+            "title": "Inflation Is Running Hot. 3 Ways Retirees Can Protect Their Income in 2027.",
+            "url": "https://www.fool.com/retirement/2027/01/01/inflation-is-running-hot-3-ways-retirees-can-protect-their-income-in-2027/"
           }
         ],
         "rsi_label": "中性",
@@ -388850,7 +391028,7 @@
         "pct_from_52w_low": 30.96,
         "market_cap": 3396072898560.0,
         "pe_trailing": 23.867954,
-        "pe_forward": 18.838133,
+        "pe_forward": 18.875416,
         "gross_margin": 0.67657,
         "roe": 0.34221,
         "debt_to_equity": 28.465,
@@ -388859,15 +391037,15 @@
         "analyst_target": 635.32465,
         "analyst_count": 54,
         "upside_pct": 38.93,
-        "rsi14": 52.52,
+        "rsi14": 60.67,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 450.06335388183595,
-        "pct_from_ma200": 1.61,
-        "vol_5d": 11966009.6,
-        "vol_60d": 25424587.466666665,
+        "ma200": 450.3647496032715,
+        "pct_from_ma200": 1.54,
+        "vol_5d": 11971680.0,
+        "vol_60d": 25425060.0,
         "vol_ratio": 0.47,
-        "change_pct": 0.07,
+        "change_pct": -1.05,
         "gross_margin_trend": [
           67.94,
           68.82,
@@ -388878,19 +391056,19 @@
         "earnings_date": "2027-01-27",
         "news": [
           {
-            "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-            "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
+            "title": "Microsoft, Costco, and Micron Have Gone Decades Without a Stock Split. Here's the One I Think Goes First.",
+            "url": "https://www.fool.com/investing/2027/01/01/microsoft-costco-and-micron-have-gone-decades-without-a-stock-split-here-s-the-one-i-think-goes-first/"
           },
           {
-            "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html"
+            "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+            "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
           },
           {
-            "title": "Opinion: “The Next Bailout” Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
-            "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c"
+            "title": "Steve Ballmer Was 24 in 1980 When He Told His Parents He Was Leaving Stanford for a Software Company. His Father Asked What Software Was. His Microsoft Stake Is Now Worth About $150 Billion",
+            "url": "https://247wallst.com/investing/2027/01/01/steve-ballmer-was-24-in-1980-when-he-told-his-parents-he-was-leaving-stanford-for-a-software-company-his-father-asked-what-software-was-his-microsoft-stake-is-now-worth-about-150-billion/"
           }
         ],
-        "rsi_label": "中性",
+        "rsi_label": "偏高",
         "vol_label": "縮量",
         "ma200_label": "均線附近",
         "pct_from_cost": 11.81,
@@ -388908,8 +391086,8 @@
         "pct_from_52w_high": -14.91,
         "pct_from_52w_low": 31.14,
         "market_cap": 1541536088064.0,
-        "pe_trailing": 433.32224,
-        "pe_forward": 180.13478,
+        "pe_trailing": 428.56042,
+        "pe_forward": 180.52501,
         "gross_margin": 0.19285999,
         "roe": 0.03844,
         "debt_to_equity": 18.295,
@@ -388918,15 +391096,15 @@
         "analyst_target": 407.37326,
         "analyst_count": 43,
         "upside_pct": 4.46,
-        "rsi14": 77.83,
+        "rsi14": 79.87,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 378.7968489074707,
-        "pct_from_ma200": 2.95,
-        "vol_5d": 19045159.4,
-        "vol_60d": 34330248.28333333,
-        "vol_ratio": 0.55,
-        "change_pct": 0.86,
+        "ma200": 378.75044891357425,
+        "pct_from_ma200": 2.97,
+        "vol_5d": 19068100.0,
+        "vol_60d": 34332160.0,
+        "vol_ratio": 0.56,
+        "change_pct": 0.63,
         "gross_margin_trend": [
           18.03,
           17.86,
@@ -388937,16 +391115,16 @@
         "earnings_date": "2027-01-27",
         "news": [
           {
-            "title": "Tesla stock suffers second-worst annual decline of all time",
-            "url": "https://finance.yahoo.com/technology/article/tesla-stock-suffers-second-worst-annual-decline-of-all-time-210422619.html"
+            "title": "Nvidia, Tesla, Anthropic, and crypto taught me 5 investing lessons for the New Year",
+            "url": "https://finance.yahoo.com/markets/article/nvidia-tesla-anthropic-and-crypto-taught-me-5-investing-lessons-for-the-new-year-130000861.html"
           },
           {
-            "title": "Tesla debuts Optimus V3 in action",
-            "url": "https://finance.yahoo.com/technology/article/tesla-debuts-optimus-v3-in-action-190518232.html"
+            "title": "8 bold AI predictions for 2027",
+            "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html"
           },
           {
-            "title": "Watch Telsa’s Optimus Gen 3 robots face off in a soccer match",
-            "url": "https://finance.yahoo.com/video/watch-telsas-optimus-gen-3-robots-face-off-in-a-soccer-match-175813517.html"
+            "title": "The Worst-Performing \"Magnificent Seven\" Stock of 2026 Could Be the List's Best in  2027",
+            "url": "https://www.fool.com/investing/2027/01/01/the-worst-performing-magnificent-seven-stock-of-2026-could-be-the-list-s-best-in-2027/"
           }
         ],
         "rsi_label": "超買",
@@ -388967,7 +391145,7 @@
         "pct_from_52w_high": -31.35,
         "pct_from_52w_low": 8.54,
         "market_cap": 3413797765120.0,
-        "pe_trailing": 14.492693,
+        "pe_trailing": 14.500261,
         "pe_forward": 17.95377,
         "gross_margin": 0.60857,
         "roe": 0.44286,
@@ -388977,15 +391155,15 @@
         "analyst_target": 389.86667,
         "analyst_count": 15,
         "upside_pct": 40.4,
-        "rsi14": 49.84,
+        "rsi14": 58.94,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 330.58298110961914,
-        "pct_from_ma200": -16.0,
-        "vol_5d": 12825553.6,
-        "vol_60d": 22921489.466666665,
+        "ma200": 330.4274726867676,
+        "pct_from_ma200": -15.96,
+        "vol_5d": 12835400.0,
+        "vol_60d": 22922310.0,
         "vol_ratio": 0.56,
-        "change_pct": -1.19,
+        "change_pct": -0.26,
         "gross_margin_trend": [
           59.65,
           58.2,
@@ -388996,16 +391174,16 @@
         "earnings_date": "2027-02-03",
         "news": [
           {
-            "title": "Musk on Google’s Gemini: “We Probably Need the 3.6T to Match Neon 2.” That’s a Win for Alphabet",
-            "url": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8"
+            "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+            "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
           },
           {
-            "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-            "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/"
+            "title": "PFF Charges 0.45% and Yields About 6.4%. Global X’s Preferred Stock ETF Charges 0.23% and Yields About 7.3%",
+            "url": "https://247wallst.com/investing/etf/2027/01/01/pff-charges-0-45-and-yields-about-6-4-global-xs-preferred-stock-etf-charges-0-23-and-yields-about-7-3/"
           },
           {
-            "title": "Bill Ackman Warns of “a Massive Global Cyber Security Problem.” That’s Great News for Palo Alto",
-            "url": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c"
+            "title": "The Dow Kicked Out Exxon in 2020 and Verizon in 2026. Both Beat Their Replacements",
+            "url": "https://247wallst.com/investing/2027/01/01/the-dow-kicked-out-exxon-in-2020-and-verizon-in-2026-both-beat-their-replacements/"
           }
         ],
         "rsi_label": "中性",
@@ -389036,33 +391214,33 @@
         "analyst_target": 564.6667,
         "analyst_count": 3,
         "upside_pct": -3.81,
-        "rsi14": 67.85,
+        "rsi14": 72.52,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 512.884849243164,
-        "pct_from_ma200": 14.45,
-        "vol_5d": 2665122.8,
-        "vol_60d": 4915220.233333333,
+        "ma200": 513.3569993591309,
+        "pct_from_ma200": 14.35,
+        "vol_5d": 2674720.0,
+        "vol_60d": 4916020.0,
         "vol_ratio": 0.54,
-        "change_pct": 0.08,
+        "change_pct": -0.74,
         "gross_margin_trend": null,
         "gross_margin_improving": null,
         "earnings_date": "2027-03-01",
         "news": [
           {
-            "title": "Goldman Sachs Stock Plunged About 62% in 2 Months. Warren Buffett’s $5 Billion Deal Kept Paying Berkshire $500 Million a Year",
-            "url": "https://247wallst.com/investing/2026/12/31/goldman-sachs-stock-plunged-about-62-in-2-months-warren-buffetts-5-billion-deal-kept-paying-berkshire-500-million-a-year/"
+            "title": "Warren Buffett Said You Should Be Ready for the Stock Market to Cut Any Stock You Own in Half. History Says He Was Right.",
+            "url": "https://www.fool.com/investing/2027/01/01/warren-buffett-said-you-should-be-ready-for-the-stock-market-to-cut-any-stock-you-own-in-half-history-says-he-was-right/"
           },
           {
-            "title": "Warren Buffett Dumped Airline Stocks in 2020 but Berkshire Now Owns $5.4 Billion of Delta",
-            "url": "https://247wallst.com/investing/2026/12/31/warren-buffett-dumped-airline-stocks-in-2020-but-berkshire-now-owns-5-4-billion-of-delta/"
+            "title": "What Warren Buffett's Investing Philosophy Can Teach Stock Buyers in 2027",
+            "url": "https://www.fool.com/investing/2027/01/01/what-warren-buffett-s-investing-philosophy-can-teach-stock-buyers-in-2027/"
           },
           {
-            "title": "Roth Conversions: Your Tax Bracket Is Only A Start",
-            "url": "https://www.trefis.com/stock/spy/articles/640824/roth-conversion-sweet-spot-medicare-costs-more-above-218-000/2026-12-31"
+            "title": "Pay Cash For A $50,000 Car, Or Borrow?",
+            "url": "https://www.trefis.com/stock/spy/articles/638821/pay-cash-for-a-50-000-car-or-borrow/2027-01-01"
           }
         ],
-        "rsi_label": "偏高",
+        "rsi_label": "超買",
         "vol_label": "縮量",
         "ma200_label": "偏高",
         "pct_from_cost": null,
@@ -389080,8 +391258,8 @@
         "pct_from_52w_high": -3.21,
         "pct_from_52w_low": 47.76,
         "market_cap": 809553231872.0,
-        "pe_trailing": 35.246754,
-        "pe_forward": 25.345861,
+        "pe_trailing": 34.878716,
+        "pe_forward": 25.319157,
         "gross_margin": 0.97678,
         "roe": 0.63507,
         "debt_to_equity": 63.568,
@@ -389090,15 +391268,15 @@
         "analyst_target": 462.65683,
         "analyst_count": 38,
         "upside_pct": 6.54,
-        "rsi14": 52.96,
+        "rsi14": 53.27,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 362.96273223876955,
-        "pct_from_ma200": 19.64,
-        "vol_5d": 3973103.8,
-        "vol_60d": 6557273.65,
+        "ma200": 363.60051666259767,
+        "pct_from_ma200": 19.43,
+        "vol_5d": 3973620.0,
+        "vol_60d": 6557316.666666667,
         "vol_ratio": 0.61,
-        "change_pct": -0.85,
+        "change_pct": -2.0,
         "gross_margin_trend": [
           80.39,
           80.36,
@@ -389109,16 +391287,16 @@
         "earnings_date": "2027-01-26",
         "news": [
           {
+            "title": "Visa Stock Has Soared 27% This Year. Is There More Room to Run in 2027?",
+            "url": "https://www.fool.com/investing/2027/01/01/visa-stock-has-soared-27-this-year-is-there-more-room-to-run-in-2027/"
+          },
+          {
+            "title": "Visa (V) Renews Exclusive Card Partnership Across Nine Countries",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-renews-exclusive-card-020908876.html"
+          },
+          {
             "title": "Visa (V) Declines More Than Market: Some Information for Investors",
             "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-declines-more-market-214505101.html"
-          },
-          {
-            "title": "Visa (V) Wins Even When You Don’t Pay with Visa",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-wins-even-don-200700968.html"
-          },
-          {
-            "title": "Visa (V) Unveils Stablecoin Platform to Co-Opt Emerging Cross-Border Payment Rails",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/visa-v-unveils-stablecoin-platform-170126381.html"
           }
         ],
         "rsi_label": "中性",
@@ -389140,7 +391318,7 @@
         "pct_from_52w_low": 35.15,
         "market_cap": 1797369888768.0,
         "pe_trailing": 23.989424,
-        "pe_forward": 19.774183,
+        "pe_forward": 19.774527,
         "gross_margin": 0.81034,
         "roe": 0.32264,
         "debt_to_equity": 42.161,
@@ -389149,15 +391327,15 @@
         "analyst_target": 840.88336,
         "analyst_count": 59,
         "upside_pct": 19.59,
-        "rsi14": 64.86,
+        "rsi14": 64.78,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 630.1167642211914,
-        "pct_from_ma200": 11.59,
-        "vol_5d": 9496542.4,
-        "vol_60d": 17806678.533333335,
+        "ma200": 630.5268252563477,
+        "pct_from_ma200": 11.51,
+        "vol_5d": 9498400.0,
+        "vol_60d": 17806833.333333332,
         "vol_ratio": 0.53,
-        "change_pct": -2.34,
+        "change_pct": -0.29,
         "gross_margin_trend": [
           82.0,
           81.67,
@@ -389168,16 +391346,16 @@
         "earnings_date": "2027-01-27",
         "news": [
           {
-            "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
-            "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html"
+            "title": "Hochul gives OpenAI, Google and Musk’s SpaceX 72 hours to report AI disasters—but most of the law’s triggers require the damage to be done first",
+            "url": "https://finance.yahoo.com/technology/ai/articles/hochul-gives-openai-google-musk-223700172.html"
           },
           {
-            "title": "Markets wrap up trading year, restaurant bankruptcies surge in 2026",
-            "url": "https://finance.yahoo.com/video/markets-wrap-up-trading-year-restaurant-bankruptcies-surge-in-2026-150521008.html"
+            "title": "Meta (META) Stock Looks Like A Bargain On Earnings",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/meta-meta-stock-looks-bargain-210755065.html"
           },
           {
-            "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
-            "url": "https://finance.yahoo.com/markets/stocks/article/amazon-stock-crushes-microsoft-alphabet-meta-and-oracle-in-2026-as-aws-fuels-its-ai-comeback-133726387.html"
+            "title": "Opinion: “Meta Could Benefit From an AI Bust,” per Dan Niles. Here Are His Other 2027 Picks",
+            "url": "https://www.tikr.com/blog/opinion-meta-could-benefit-from-an-ai-bust-per-dan-niles-here-are-his-other-2027-picks?ref=yahoofinance&tlnk=yf-270101-3f772mxp"
           }
         ],
         "rsi_label": "偏高",
@@ -389205,18 +391383,18 @@
         "debt_to_equity": 8.897,
         "fcf": 10374124544.0,
         "fcf_yield": 1.99,
-        "analyst_target": 1937.0854,
+        "analyst_target": 1937.9025,
         "analyst_count": 17,
-        "upside_pct": 43.03,
-        "rsi14": 55.36,
+        "upside_pct": 43.09,
+        "rsi14": 60.82,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 1588.746943359375,
-        "pct_from_ma200": -14.76,
-        "vol_5d": 883348.8,
-        "vol_60d": 1667935.7333333334,
+        "ma200": 1588.6058026123046,
+        "pct_from_ma200": -14.75,
+        "vol_5d": 883560.0,
+        "vol_60d": 1667953.3333333333,
         "vol_ratio": 0.53,
-        "change_pct": -0.55,
+        "change_pct": -0.98,
         "gross_margin_trend": [
           52.83,
           51.28,
@@ -389227,19 +391405,19 @@
         "earnings_date": "2027-01-27",
         "news": [
           {
-            "title": "Unless US Buyers Replace China, Memory Could “End Up in a Down Cycle,” per Matt Bryson. Micron Isn’t Immune",
-            "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w"
+            "title": "3 Rare Earth Stocks as US Supply Chains Shift Away From China",
+            "url": "https://finance.yahoo.com/markets/stocks/articles/3-rare-earth-stocks-us-170858900.html"
           },
           {
-            "title": "SK Hynix Just Ordered Another $6.9 Billion of ASML Machines",
-            "url": "https://247wallst.com/investing/2026/12/31/sk-hynix-just-ordered-another-6-9-billion-of-asml-machines/"
+            "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+            "url": "https://247wallst.com/investing/2027/01/01/the-chip-crash-spared-just-4-of-21-stocks-led-by-broadcom-and-nxp/"
           },
           {
-            "title": "Lam Research Is Up 3% in 2026 and ASML 41%: Which Is the Better Buy?",
-            "url": "https://www.tikr.com/blog/lam-research-is-up-3-in-2026-and-asml-41-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-6r92q5qp"
+            "title": "Intel’s CEO Admitted Cutting-Edge Chips Are “Increasingly Expensive” Which is Why I Can’t Stop Buying ASML",
+            "url": "https://247wallst.com/investing/2027/01/01/intels-ceo-admitted-cutting-edge-chips-are-increasingly-expensive-which-is-why-i-cant-stop-buying-asml/"
           }
         ],
-        "rsi_label": "中性",
+        "rsi_label": "偏高",
         "vol_label": "縮量",
         "ma200_label": "偏低",
         "pct_from_cost": null,
@@ -389264,18 +391442,18 @@
         "debt_to_equity": 15.188,
         "fcf": 1042594725888.0,
         "fcf_yield": 59.28,
-        "analyst_target": 592.09296,
-        "analyst_count": 20,
-        "upside_pct": 74.61,
-        "rsi14": 50.49,
+        "analyst_target": 596.93994,
+        "analyst_count": 19,
+        "upside_pct": 76.04,
+        "rsi14": 58.3,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 399.8834637451172,
+        "ma200": 399.8630160522461,
         "pct_from_ma200": -15.2,
-        "vol_5d": 7004100.6,
-        "vol_60d": 14376215.05,
+        "vol_5d": 7006260.0,
+        "vol_60d": 14376395.0,
         "vol_ratio": 0.49,
-        "change_pct": -0.35,
+        "change_pct": -0.67,
         "gross_margin_trend": [
           59.89,
           56.12,
@@ -389286,16 +391464,16 @@
         "earnings_date": "2027-01-14",
         "news": [
           {
-            "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-            "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
+            "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+            "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq"
           },
           {
-            "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html"
+            "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+            "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/"
           },
           {
-            "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-            "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
+            "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+            "url": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/"
           }
         ],
         "rsi_label": "中性",
@@ -389316,8 +391494,8 @@
         "pct_from_52w_high": -2.61,
         "pct_from_52w_low": 97.93,
         "market_cap": 507295596544.0,
-        "pe_trailing": 138.51315,
-        "pe_forward": 82.04509,
+        "pe_trailing": 145.2,
+        "pe_forward": 82.00514,
         "gross_margin": 0.84744,
         "roe": 0.40907001,
         "debt_to_equity": 1.986,
@@ -389326,15 +391504,15 @@
         "analyst_target": 224.84454,
         "analyst_count": 33,
         "upside_pct": 6.79,
-        "rsi14": 72.36,
+        "rsi14": 79.88,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 159.77387447357177,
-        "pct_from_ma200": 31.77,
-        "vol_5d": 13764007.0,
-        "vol_60d": 22299105.583333332,
+        "ma200": 160.05117443084717,
+        "pct_from_ma200": 31.55,
+        "vol_5d": 13769920.0,
+        "vol_60d": 22299598.333333332,
         "vol_ratio": 0.62,
-        "change_pct": 2.11,
+        "change_pct": -1.12,
         "gross_margin_trend": [
           82.37,
           80.25,
@@ -389345,16 +391523,16 @@
         "earnings_date": "2027-02-01",
         "news": [
           {
-            "title": "Palantir stock closes at a record high, up 20% this year",
-            "url": "https://finance.yahoo.com/video/palantir-stock-closes-at-a-record-high-up-20-this-year-144127963.html"
+            "title": "Axon Made About $1 Billion Before Stock Pay in 2024-2025 and “Pretty Much Nothing” After. Holders Pay in Dilution",
+            "url": "https://www.tikr.com/blog/axon-made-about-1-billion-before-stock-pay-in-2024-2025-and-pretty-much-nothing-after-holders-pay-in-dilution?ref=yahoofinance&tlnk=yf-270101-v7ccp7fq"
           },
           {
-            "title": "Palantir stock hits record high as its biggest Pentagon contract surges",
-            "url": "https://finance.yahoo.com/technology/article/palantir-stock-hits-record-high-as-its-biggest-pentagon-contract-surges-133636052.html"
+            "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+            "url": "https://247wallst.com/investing/2027/01/01/the-nasdaq-100-just-dumped-coreweave-and-smart-money-quietly-rotated-into-profitable-ai-software-instead/"
           },
           {
-            "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
-            "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/"
+            "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+            "url": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31"
           }
         ],
         "rsi_label": "超買",
@@ -389385,33 +391563,33 @@
         "analyst_target": null,
         "analyst_count": null,
         "upside_pct": null,
-        "rsi14": 23.28,
+        "rsi14": 38.05,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 388.51754974365235,
-        "pct_from_ma200": -15.86,
-        "vol_5d": 5714629.0,
-        "vol_60d": 9137690.75,
+        "ma200": 387.85559982299804,
+        "pct_from_ma200": -15.72,
+        "vol_5d": 5773380.0,
+        "vol_60d": 9142586.666666666,
         "vol_ratio": 0.63,
-        "change_pct": -0.62,
+        "change_pct": 1.44,
         "gross_margin_trend": null,
         "gross_margin_improving": null,
         "earnings_date": null,
         "news": [
           {
+            "title": "Her Late Brother Paid About $34,000 for a Kilo Gold Bar in 2010 and Kept It in a Bank Box. His 68-Year-Old Sister Now Owns It, It’s Worth About $116,900, and the Gain From His Lifetime Will Never Be Taxed",
+            "url": "https://247wallst.com/personal-finance/2027/01/01/her-late-brother-paid-about-34000-for-a-kilo-gold-bar-in-2010-and-kept-it-in-a-bank-box-his-68-year-old-sister-now-owns-it-its-worth-about-116900-and-the-gain-from-his-lifetime-will-never-be/"
+          },
+          {
+            "title": "His Grandmother Bought 28 Gold Coins for About $8,100 Two Days Before the Year 2000 and Hid Them in a Flour Tin. Her 44-Year-Old Grandson Found Them Worth About $101,800",
+            "url": "https://247wallst.com/personal-finance/2026/12/31/his-grandmother-bought-28-gold-coins-for-about-8100-two-days-before-the-year-2000-and-hid-them-in-a-flour-tin-her-44-year-old-grandson-found-them-worth-about-101800/"
+          },
+          {
             "title": "A 53-Year-Old Bought $80,000 of a Gold Stock in 2013 That Paid Her $1,414 a Year. Now 66, After 13 Raises in a Row, She Collects $3,456 a Year, and Her Shares Are Worth About $503,800",
             "url": "https://247wallst.com/personal-finance/2026/12/31/a-53-year-old-bought-80000-of-a-gold-stock-in-2013-that-paid-her-1414-a-year-now-66-after-13-raises-in-a-row-she-collects-3456-a-year-and-her-shares-are-worth-about-503800/"
-          },
-          {
-            "title": "AI Boom Or Bust? Plan $1 Million For Both",
-            "url": "https://www.trefis.com/stock/spy/articles/638767/when-tech-stocks-fell-in-2022-stocks-vs-a-mix-with-treasuries-and-gold/2026-12-31"
-          },
-          {
-            "title": "Gold Prices Today: What The Precious Metal’s Latest Move Is Telling Investors",
-            "url": "https://247wallst.com/investing/2026/12/31/gold-prices-today-what-the-precious-metals-latest-move-is-telling-investors/"
           }
         ],
-        "rsi_label": "超賣",
+        "rsi_label": "偏低",
         "vol_label": "縮量",
         "ma200_label": "偏低",
         "pct_from_cost": null,
@@ -389429,10 +391607,10 @@
             "label": "恐慌指數 FGI",
             "description": "CNN Fear & Greed < 25（極度恐慌）",
             "threshold": 25,
-            "value": 40.8,
+            "value": 40.7,
             "triggered": false,
-            "gap": 15.8,
-            "tip": "目前 40.8，距觸發 +15.8"
+            "gap": 15.7,
+            "tip": "目前 40.7，距觸發 +15.7"
           },
           {
             "id": "vix",
@@ -389463,9 +391641,9 @@
         {
           "symbol": "BRK-B",
           "price": 587.01,
-          "rsi14": 67.85,
+          "rsi14": 72.52,
           "vol_ratio": 0.54,
-          "change_pct": 0.08,
+          "change_pct": -0.74,
           "pyramid": {
             "triggered": false,
             "levels": [],
@@ -389478,9 +391656,9 @@
         {
           "symbol": "V",
           "price": 434.24,
-          "rsi14": 52.96,
+          "rsi14": 53.27,
           "vol_ratio": 0.61,
-          "change_pct": -0.85,
+          "change_pct": -2.0,
           "pyramid": {
             "triggered": false,
             "levels": [],
@@ -389493,9 +391671,9 @@
         {
           "symbol": "META",
           "price": 703.13,
-          "rsi14": 64.86,
+          "rsi14": 64.78,
           "vol_ratio": 0.53,
-          "change_pct": -2.34,
+          "change_pct": -0.29,
           "pyramid": {
             "triggered": false,
             "levels": [],
@@ -389508,9 +391686,9 @@
         {
           "symbol": "ASML",
           "price": 1354.29,
-          "rsi14": 55.36,
+          "rsi14": 60.82,
           "vol_ratio": 0.53,
-          "change_pct": -0.55,
+          "change_pct": -0.98,
           "pyramid": {
             "triggered": false,
             "levels": [],
@@ -389523,9 +391701,9 @@
         {
           "symbol": "GOOG",
           "price": 277.68,
-          "rsi14": 49.84,
+          "rsi14": 58.94,
           "vol_ratio": 0.56,
-          "change_pct": -1.19,
+          "change_pct": -0.26,
           "pyramid": {
             "triggered": true,
             "base_price": 309.1,
@@ -389549,7 +391727,7 @@
         {
           "symbol": "ASML",
           "price": 1354.29,
-          "change_pct": -0.55,
+          "change_pct": -0.98,
           "buffett": {
             "status": "green",
             "label": "🟢 護城河穩固",
@@ -389571,8 +391749,8 @@
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=55.36，成交量=0.53x",
-            "rsi": 55.36,
+            "reason": "RSI=60.82，成交量=0.53x",
+            "rsi": 60.82,
             "vol_ratio": 0.53,
             "rsi_ok": false,
             "vol_ok": false
@@ -389584,7 +391762,7 @@
         {
           "symbol": "V",
           "price": 434.24,
-          "change_pct": -0.85,
+          "change_pct": -2.0,
           "buffett": {
             "status": "green",
             "label": "🟢 護城河穩固",
@@ -389597,17 +391775,17 @@
           "marks": {
             "status": "red",
             "label": "🔴 估值偏高",
-            "reason": "PE 35.246754 vs 10年均值 29.5（折扣 -19%）",
-            "pe_now": 35.246754,
+            "reason": "PE 34.878716 vs 10年均值 29.5（折扣 -18%）",
+            "pe_now": 34.878716,
             "pe_mean": 29.5,
-            "discount_pct": -19.5,
+            "discount_pct": -18.2,
             "undervalued": false
           },
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=52.96，成交量=0.61x",
-            "rsi": 52.96,
+            "reason": "RSI=53.27，成交量=0.61x",
+            "rsi": 53.27,
             "vol_ratio": 0.61,
             "rsi_ok": false,
             "vol_ok": false
@@ -389619,7 +391797,7 @@
         {
           "symbol": "META",
           "price": 703.13,
-          "change_pct": -2.34,
+          "change_pct": -0.29,
           "buffett": {
             "status": "green",
             "label": "🟢 護城河穩固",
@@ -389641,8 +391819,8 @@
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=64.86，成交量=0.53x",
-            "rsi": 64.86,
+            "reason": "RSI=64.78，成交量=0.53x",
+            "rsi": 64.78,
             "vol_ratio": 0.53,
             "rsi_ok": false,
             "vol_ok": false
@@ -389654,7 +391832,7 @@
         {
           "symbol": "GOOG",
           "price": 277.68,
-          "change_pct": -1.19,
+          "change_pct": -0.26,
           "buffett": {
             "status": "yellow",
             "label": "🟡 部分條件成立",
@@ -389667,17 +391845,17 @@
           "marks": {
             "status": "green",
             "label": "🟢 歷史低估值區",
-            "reason": "PE 14.492693 vs 10年均值 25.1（折扣 42%）",
-            "pe_now": 14.492693,
+            "reason": "PE 14.500261 vs 10年均值 25.1（折扣 42%）",
+            "pe_now": 14.500261,
             "pe_mean": 25.1,
-            "discount_pct": 42.3,
+            "discount_pct": 42.2,
             "undervalued": true
           },
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=49.84，成交量=0.56x",
-            "rsi": 49.84,
+            "reason": "RSI=58.94，成交量=0.56x",
+            "rsi": 58.94,
             "vol_ratio": 0.56,
             "rsi_ok": false,
             "vol_ok": false
@@ -389689,7 +391867,7 @@
         {
           "symbol": "TSM",
           "price": 339.09,
-          "change_pct": -0.35,
+          "change_pct": -0.67,
           "buffett": {
             "status": "green",
             "label": "🟢 護城河穩固",
@@ -389711,8 +391889,8 @@
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=50.49，成交量=0.49x",
-            "rsi": 50.49,
+            "reason": "RSI=58.3，成交量=0.49x",
+            "rsi": 58.3,
             "vol_ratio": 0.49,
             "rsi_ok": false,
             "vol_ok": false
@@ -389724,7 +391902,7 @@
         {
           "symbol": "PLTR",
           "price": 210.54,
-          "change_pct": 2.11,
+          "change_pct": -1.12,
           "buffett": {
             "status": "green",
             "label": "🟢 護城河穩固",
@@ -389737,17 +391915,17 @@
           "marks": {
             "status": "yellow",
             "label": "🟡 估值中性",
-            "reason": "PE 138.51315 vs 10年均值 155.3（折扣 11%）（需更大安全邊際）",
-            "pe_now": 138.51315,
+            "reason": "PE 145.2 vs 10年均值 155.3（折扣 7%）（需更大安全邊際）",
+            "pe_now": 145.2,
             "pe_mean": 155.3,
-            "discount_pct": 10.8,
+            "discount_pct": 6.5,
             "undervalued": false
           },
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=72.36，成交量=0.62x",
-            "rsi": 72.36,
+            "reason": "RSI=79.88，成交量=0.62x",
+            "rsi": 79.88,
             "vol_ratio": 0.62,
             "rsi_ok": false,
             "vol_ok": false
@@ -389759,7 +391937,7 @@
         {
           "symbol": "BRK-B",
           "price": 587.01,
-          "change_pct": 0.08,
+          "change_pct": -0.74,
           "buffett": {
             "status": "red",
             "label": "🔴 基本面偏弱",
@@ -389781,8 +391959,8 @@
           "tech": {
             "status": "red",
             "label": "🔴 尚未出現反轉訊號",
-            "reason": "RSI=67.85，成交量=0.54x",
-            "rsi": 67.85,
+            "reason": "RSI=72.52，成交量=0.54x",
+            "rsi": 72.52,
             "vol_ratio": 0.54,
             "rsi_ok": false,
             "vol_ok": false
@@ -389820,8 +391998,8 @@
         "tech": {
           "status": "red",
           "label": "🔴 尚未出現反轉訊號",
-          "reason": "RSI=53.3，成交量=0.58x",
-          "rsi": 53.3,
+          "reason": "RSI=58.77，成交量=0.58x",
+          "rsi": 58.77,
           "vol_ratio": 0.58,
           "rsi_ok": false,
           "vol_ok": false
@@ -389843,85 +392021,85 @@
           "QQQ": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=56.71，量能0.56x，暫無反轉訊號",
-            "rsi": 56.71,
-            "vol": 0.56
+            "reason": "RSI=63.69，量能0.57x，暫無反轉訊號",
+            "rsi": 63.69,
+            "vol": 0.57
           },
           "SMH": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=50.8，量能0.53x，暫無反轉訊號",
-            "rsi": 50.8,
-            "vol": 0.53
+            "reason": "RSI=56.18，量能0.54x，暫無反轉訊號",
+            "rsi": 56.18,
+            "vol": 0.54
           },
           "NVDA": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=53.3，量能0.58x，暫無反轉訊號",
-            "rsi": 53.3,
+            "reason": "RSI=58.77，量能0.58x，暫無反轉訊號",
+            "rsi": 58.77,
             "vol": 0.58
           },
           "MSFT": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=52.52，量能0.47x，暫無反轉訊號",
-            "rsi": 52.52,
+            "reason": "RSI=60.67，量能0.47x，暫無反轉訊號",
+            "rsi": 60.67,
             "vol": 0.47
           },
           "TSLA": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=77.83，量能0.55x，暫無反轉訊號",
-            "rsi": 77.83,
-            "vol": 0.55
+            "reason": "RSI=79.87，量能0.56x，暫無反轉訊號",
+            "rsi": 79.87,
+            "vol": 0.56
           },
           "GOOG": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=49.84，量能0.56x，暫無反轉訊號",
-            "rsi": 49.84,
+            "reason": "RSI=58.94，量能0.56x，暫無反轉訊號",
+            "rsi": 58.94,
             "vol": 0.56
           },
           "BRK-B": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=67.85，量能0.54x，暫無反轉訊號",
-            "rsi": 67.85,
+            "reason": "RSI=72.52，量能0.54x，暫無反轉訊號",
+            "rsi": 72.52,
             "vol": 0.54
           },
           "V": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=52.96，量能0.61x，暫無反轉訊號",
-            "rsi": 52.96,
+            "reason": "RSI=53.27，量能0.61x，暫無反轉訊號",
+            "rsi": 53.27,
             "vol": 0.61
           },
           "META": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=64.86，量能0.53x，暫無反轉訊號",
-            "rsi": 64.86,
+            "reason": "RSI=64.78，量能0.53x，暫無反轉訊號",
+            "rsi": 64.78,
             "vol": 0.53
           },
           "ASML": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=55.36，量能0.53x，暫無反轉訊號",
-            "rsi": 55.36,
+            "reason": "RSI=60.82，量能0.53x，暫無反轉訊號",
+            "rsi": 60.82,
             "vol": 0.53
           },
           "TSM": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=50.49，量能0.49x，暫無反轉訊號",
-            "rsi": 50.49,
+            "reason": "RSI=58.3，量能0.49x，暫無反轉訊號",
+            "rsi": 58.3,
             "vol": 0.49
           },
           "PLTR": {
             "status": "🔴",
             "label": "尚未到位",
-            "reason": "RSI=72.36，量能0.62x，暫無反轉訊號",
-            "rsi": 72.36,
+            "reason": "RSI=79.88，量能0.62x，暫無反轉訊號",
+            "rsi": 79.88,
             "vol": 0.62
           }
         },
@@ -390042,15 +392220,15 @@
           "TSLA": {
             "status": "🔴",
             "label": "仍在歷史高估值區，風險偏高",
-            "reason": "PE=433.32224 vs 10年均值190.7（溢價127%）",
-            "pe_now": 433.32224,
+            "reason": "PE=428.56042 vs 10年均值190.7（溢價125%）",
+            "pe_now": 428.56042,
             "pe_mean": 190.7
           },
           "GOOG": {
             "status": "🟢",
             "label": "歷史低估值區，風險報酬合理",
-            "reason": "PE=14.492693 vs 10年均值25.1（低估42%）",
-            "pe_now": 14.492693,
+            "reason": "PE=14.500261 vs 10年均值25.1（低估42%）",
+            "pe_now": 14.500261,
             "pe_mean": 25.1
           },
           "BRK-B": {
@@ -390063,8 +392241,8 @@
           "V": {
             "status": "🔴",
             "label": "仍在歷史高估值區，風險偏高",
-            "reason": "PE=35.246754 vs 10年均值29.5（溢價19%）",
-            "pe_now": 35.246754,
+            "reason": "PE=34.878716 vs 10年均值29.5（溢價18%）",
+            "pe_now": 34.878716,
             "pe_mean": 29.5
           },
           "META": {
@@ -390091,8 +392269,8 @@
           "PLTR": {
             "status": "🟡",
             "label": "估值中性，需更大安全邊際",
-            "reason": "PE=138.51315 vs 10年均值155.3（折扣11%，不夠大）",
-            "pe_now": 138.51315,
+            "reason": "PE=145.2 vs 10年均值155.3（折扣7%，不夠大）",
+            "pe_now": 145.2,
             "pe_mean": 155.3
           }
         },
@@ -390112,9 +392290,9 @@
         "is_etf": true,
         "price": 90.9,
         "week52_high": 116.6,
-        "week52_low": 65.6,
+        "week52_low": 65.8,
         "pct_from_52w_high": -22.04,
-        "pct_from_52w_low": 38.57,
+        "pct_from_52w_low": 38.15,
         "market_cap": 2583054516224.0,
         "pe_trailing": null,
         "pe_forward": null,
@@ -390126,15 +392304,15 @@
         "analyst_target": null,
         "analyst_count": null,
         "upside_pct": null,
-        "rsi14": 51.87,
+        "rsi14": 49.64,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 98.16476428985595,
-        "pct_from_ma200": -7.4,
-        "vol_5d": 72943225.4,
-        "vol_60d": 191844373.85,
+        "ma200": 98.23858081817627,
+        "pct_from_ma200": -7.47,
+        "vol_5d": 72506295.0,
+        "vol_60d": 191807962.98333332,
         "vol_ratio": 0.38,
-        "change_pct": 0.77,
+        "change_pct": -0.66,
         "gross_margin_trend": null,
         "gross_margin_improving": null,
         "earnings_date": null,
@@ -390166,13 +392344,13 @@
         "analyst_target": null,
         "analyst_count": null,
         "upside_pct": null,
-        "rsi14": 47.52,
+        "rsi14": 44.65,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 26.076456556320192,
-        "pct_from_ma200": -22.34,
-        "vol_5d": 132518248.2,
-        "vol_60d": 326038418.31666666,
+        "ma200": 26.083820123672485,
+        "pct_from_ma200": -22.37,
+        "vol_5d": 132541198.0,
+        "vol_60d": 326040330.8,
         "vol_ratio": 0.41,
         "change_pct": -0.39,
         "gross_margin_trend": null,
@@ -390206,15 +392384,15 @@
         "analyst_target": null,
         "analyst_count": null,
         "upside_pct": null,
-        "rsi14": 62.16,
+        "rsi14": 64.61,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 16.37210002422333,
-        "pct_from_ma200": -15.16,
-        "vol_5d": 9747536.6,
-        "vol_60d": 21115091.9,
+        "ma200": 16.378350024223327,
+        "pct_from_ma200": -15.19,
+        "vol_5d": 9732979.6,
+        "vol_60d": 21113878.816666666,
         "vol_ratio": 0.46,
-        "change_pct": 1.11,
+        "change_pct": 1.76,
         "gross_margin_trend": null,
         "gross_margin_improving": null,
         "earnings_date": null,
@@ -390294,7 +392472,7 @@
         "pct_from_52w_high": -16.99,
         "pct_from_52w_low": 39.16,
         "market_cap": 55754585276416.0,
-        "pe_trailing": 22.314478,
+        "pe_trailing": 22.05807,
         "pe_forward": 14.337245,
         "gross_margin": 0.65846,
         "roe": 0.4186,
@@ -390307,7 +392485,7 @@
         "rsi14": 53.08,
         "kd_k": null,
         "kd_d": null,
-        "ma200": 2258.2545379638673,
+        "ma200": 2258.2545184326173,
         "pct_from_ma200": -4.79,
         "vol_5d": 15876575.2,
         "vol_60d": 32763109.7,
@@ -390323,16 +392501,16 @@
         "earnings_date": "2027-01-14",
         "news": [
           {
-            "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
-            "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-avgo-customers-face-two-210756010.html"
+            "title": "Opinion: Broadcom, Micron and Nvidia “Should Do Very Well Next Year,” per Bryn Talkington. The Market’s Earnings Growth Lives There",
+            "url": "https://www.tikr.com/blog/opinion-broadcom-micron-and-nvidia-should-do-very-well-next-year-per-bryn-talkington-the-markets-earnings-growth-lives-there?ref=yahoofinance&tlnk=yf-270101-64jr3rxq"
           },
           {
-            "title": "Montaka Exited Taiwan Semiconductor Manufacturing Company Limited (TSM) Following Strong Gain",
-            "url": "https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html"
+            "title": "‘NVIDIA Is Rigorous About Consistent Pricing,’ Says Elon Musk. NVDA Sank 27% in 2026. Here’s What It Means for a 64-Year-Old With $200,000 in NVIDIA",
+            "url": "https://247wallst.com/investing/2027/01/01/nvidia-is-rigorous-about-consistent-pricing-says-elon-musk-nvda-sank-27-in-2026-heres-what-it-means-for-a-64-year-old-with-200000-in-nvidia/"
           },
           {
-            "title": "Broadcom, Marvell Can’t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-            "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral"
+            "title": "Taiwan Semiconductor’s CEO Dismissed Rival Fabs With “There Are No Shortcuts”—Why I Can’t Stop Buying",
+            "url": "https://247wallst.com/investing/2027/01/01/taiwan-semiconductors-ceo-dismissed-rival-fabs-with-there-are-no-shortcuts-why-i-cant-stop-buying/"
           }
         ],
         "tw_name": "2330.TW",
@@ -390351,7 +392529,7 @@
         "pct_from_52w_low": 164.31,
         "market_cap": 5973265612800.0,
         "pe_trailing": 60.128616,
-        "pe_forward": 24.180748,
+        "pe_forward": 24.181282,
         "gross_margin": 0.46240002,
         "roe": 0.22211,
         "debt_to_equity": 34.319,
@@ -390454,5 +392632,5 @@
       }
     }
   },
-  "updated": "2027-01-01T02:22:14.573932+00:00"
+  "updated": "2027-01-02T02:23:16.883200+00:00"
 }
